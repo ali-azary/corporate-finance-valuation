@@ -1,0 +1,911 @@
+symbol,entity,fiscal_end,item,value_usd_m,tag,form,filed
+MRK,"Merck & Co., Inc.",2016-12-31,revenue,39807.0,Revenues,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,revenue,40122.0,Revenues,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,revenue,42294.0,Revenues,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,revenue,39121.0,Revenues,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,revenue,41518.0,Revenues,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,revenue,48704.0,Revenues,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,revenue,59283.0,Revenues,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,revenue,60115.0,Revenues,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,revenue,64168.0,Revenues,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,revenue,65011.0,Revenues,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,pretax_income,5401.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,pretax_income,4659.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,pretax_income,6521.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,pretax_income,8701.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,pretax_income,7171.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,pretax_income,5863.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,pretax_income,13879.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,pretax_income,16444.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,pretax_income,1889.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,pretax_income,19936.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,pretax_income,21067.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,tax_expense,942.0,IncomeTaxExpenseBenefit,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,tax_expense,718.0,IncomeTaxExpenseBenefit,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,tax_expense,4103.0,IncomeTaxExpenseBenefit,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,tax_expense,2508.0,IncomeTaxExpenseBenefit,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,tax_expense,1565.0,IncomeTaxExpenseBenefit,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,tax_expense,1340.0,IncomeTaxExpenseBenefit,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,tax_expense,1521.0,IncomeTaxExpenseBenefit,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,tax_expense,1918.0,IncomeTaxExpenseBenefit,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,tax_expense,1512.0,IncomeTaxExpenseBenefit,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,tax_expense,2803.0,IncomeTaxExpenseBenefit,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,tax_expense,2804.0,IncomeTaxExpenseBenefit,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,net_income,4442.0,NetIncomeLoss,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,net_income,3920.0,NetIncomeLoss,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,net_income,2394.0,NetIncomeLoss,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,net_income,6220.0,NetIncomeLoss,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,net_income,9843.0,NetIncomeLoss,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,net_income,7067.0,NetIncomeLoss,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,net_income,13049.0,NetIncomeLoss,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,net_income,14519.0,NetIncomeLoss,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,net_income,365.0,NetIncomeLoss,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,net_income,17117.0,NetIncomeLoss,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,net_income,18254.0,NetIncomeLoss,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,interest_expense,672.0,InterestExpense,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,interest_expense,693.0,InterestExpense,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,interest_expense,754.0,InterestExpense,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,interest_expense,772.0,InterestExpense,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,interest_expense,893.0,InterestExpense,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,interest_expense,831.0,InterestExpense,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,interest_expense,806.0,InterestExpense,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,interest_expense,962.0,InterestExpense,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,interest_expense,1146.0,InterestExpense,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2024-12-31,interest_expense,1271.0,InterestExpenseNonoperating,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,interest_expense,1357.0,InterestExpenseNonoperating,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,interest_paid,779.0,InterestPaidNet,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,interest_paid,937.0,InterestPaidNet,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,interest_paid,1100.0,InterestPaidNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,interest_paid,1300.0,InterestPaidNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,interest_paid,1300.0,InterestPaidNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,income_taxes_paid,1800.0,IncomeTaxesPaid,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,income_taxes_paid,1800.0,IncomeTaxesPaid,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,income_taxes_paid,4900.0,IncomeTaxesPaid,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,income_taxes_paid,1500.0,IncomeTaxesPaid,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,income_taxes_paid,4500.0,IncomeTaxesPaid,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,income_taxes_paid,2740.0,IncomeTaxesPaid,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,income_taxes_paid,2412.0,IncomeTaxesPaid,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,income_taxes_paid,3239.0,IncomeTaxesPaid,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,income_taxes_paid,4338.0,IncomeTaxesPaid,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,income_taxes_paid,3928.0,IncomeTaxesPaid,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,income_taxes_paid,6086.0,IncomeTaxesPaid,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,deferred_tax_expense,-764.0,DeferredIncomeTaxExpenseBenefit,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,deferred_tax_expense,-1521.0,DeferredIncomeTaxExpenseBenefit,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,deferred_tax_expense,-2621.0,DeferredIncomeTaxExpenseBenefit,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,deferred_tax_expense,-509.0,DeferredIncomeTaxExpenseBenefit,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,deferred_tax_expense,-560.0,DeferredIncomeTaxExpenseBenefit,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,deferred_tax_expense,-566.0,DeferredIncomeTaxExpenseBenefit,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,deferred_tax_expense,187.0,DeferredIncomeTaxExpenseBenefit,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,deferred_tax_expense,-1568.0,DeferredIncomeTaxExpenseBenefit,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,deferred_tax_expense,-1899.0,DeferredIncomeTaxExpenseBenefit,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,deferred_tax_expense,-1249.0,DeferredIncomeTaxExpenseBenefit,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,deferred_tax_expense,-1671.0,DeferredIncomeTaxExpenseBenefit,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,cfo,12538.0,NetCashProvidedByUsedInOperatingActivities,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,cfo,10376.0,NetCashProvidedByUsedInOperatingActivities,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,cfo,6451.0,NetCashProvidedByUsedInOperatingActivities,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,cfo,10922.0,NetCashProvidedByUsedInOperatingActivities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,cfo,13440.0,NetCashProvidedByUsedInOperatingActivities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,cfo,10253.0,NetCashProvidedByUsedInOperatingActivities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2022-12-31,cfo,19095.0,NetCashProvidedByUsedInOperatingActivities,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,cfo,13006.0,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,cfo,21468.0,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,cfo,16472.0,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,cfi,-4758.0,NetCashProvidedByUsedInInvestingActivities,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,cfi,-3210.0,NetCashProvidedByUsedInInvestingActivities,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,cfi,2679.0,NetCashProvidedByUsedInInvestingActivities,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,cfi,4314.0,NetCashProvidedByUsedInInvestingActivities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,cfi,-2629.0,NetCashProvidedByUsedInInvestingActivities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,cfi,-9443.0,NetCashProvidedByUsedInInvestingActivities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2022-12-31,cfi,-4960.0,NetCashProvidedByUsedInInvestingActivities,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,cfi,-14083.0,NetCashProvidedByUsedInInvestingActivities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,cfi,-7734.0,NetCashProvidedByUsedInInvestingActivities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,cfi,-13741.0,NetCashProvidedByUsedInInvestingActivities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,cff,-5387.0,NetCashProvidedByUsedInFinancingActivities,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,cff,-9044.0,NetCashProvidedByUsedInFinancingActivities,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,cff,-10006.0,NetCashProvidedByUsedInFinancingActivities,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,cff,-13160.0,NetCashProvidedByUsedInFinancingActivities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,cff,-8861.0,NetCashProvidedByUsedInFinancingActivities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,cff,-2832.0,NetCashProvidedByUsedInFinancingActivities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2022-12-31,cff,-9119.0,NetCashProvidedByUsedInFinancingActivities,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,cff,-4810.0,NetCashProvidedByUsedInFinancingActivities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,cff,-7032.0,NetCashProvidedByUsedInFinancingActivities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,cff,-1922.0,NetCashProvidedByUsedInFinancingActivities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,depreciation,1600.0,Depreciation,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,depreciation,1600.0,Depreciation,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,depreciation,1500.0,Depreciation,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,depreciation,1416.0,Depreciation,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,depreciation,1615.0,Depreciation,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,depreciation,1669.0,Depreciation,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,depreciation,1578.0,Depreciation,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,depreciation,1824.0,Depreciation,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,depreciation,1828.0,Depreciation,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,depreciation,2104.0,Depreciation,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,depreciation,3045.0,Depreciation,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,amortization_intangibles,4800.0,AmortizationOfIntangibleAssets,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,amortization_intangibles,3800.0,AmortizationOfIntangibleAssets,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,amortization_intangibles,3200.0,AmortizationOfIntangibleAssets,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,amortization_intangibles,3100.0,AmortizationOfIntangibleAssets,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,amortization_intangibles,1700.0,AmortizationOfIntangibleAssets,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,amortization_intangibles,1800.0,AmortizationOfIntangibleAssets,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,amortization_intangibles,1600.0,AmortizationOfIntangibleAssets,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,amortization_intangibles,2100.0,AmortizationOfIntangibleAssets,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,amortization_intangibles,2000.0,AmortizationOfIntangibleAssets,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,amortization_intangibles,2400.0,AmortizationOfIntangibleAssets,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,amortization_intangibles,2800.0,AmortizationOfIntangibleAssets,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,sbc,299.0,ShareBasedCompensation,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,sbc,300.0,ShareBasedCompensation,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,sbc,312.0,ShareBasedCompensation,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,sbc,348.0,ShareBasedCompensation,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,sbc,388.0,ShareBasedCompensation,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,sbc,441.0,ShareBasedCompensation,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,sbc,479.0,ShareBasedCompensation,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,sbc,541.0,ShareBasedCompensation,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,sbc,645.0,ShareBasedCompensation,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,sbc,761.0,ShareBasedCompensation,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,sbc,820.0,ShareBasedCompensation,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2019-12-31,acquired_iprd_expense,0.0,ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,acquired_iprd_expense,0.0,ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,acquired_iprd_expense,1556.0,ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,acquired_iprd_expense,0.0,ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,acquired_iprd_expense,11409.0,ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,acquired_iprd_expense,3456.0,ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,acquired_iprd_expense,0.0,ResearchAndDevelopmentAssetAcquiredOtherThanThroughBusinessCombinationWrittenOff,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,intangible_impairment,302.0,ImpairmentOfIntangibleAssetsExcludingGoodwill,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,intangible_impairment,1749.0,ImpairmentOfIntangibleAssetsExcludingGoodwill,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,intangible_impairment,792.0,ImpairmentOfIntangibleAssetsExcludingGoodwill,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,intangible_impairment,39.0,ImpairmentOfIntangibleAssetsExcludingGoodwill,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,intangible_impairment,55.0,ImpairmentOfIntangibleAssetsExcludingGoodwill,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,restructuring_charge,619.0,RestructuringCharges,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,restructuring_charge,651.0,RestructuringCharges,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,restructuring_charge,776.0,RestructuringCharges,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,restructuring_charge,632.0,RestructuringCharges,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,restructuring_charge,626.0,RestructuringCharges,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,restructuring_charge,575.0,RestructuringCharges,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,restructuring_charge,661.0,RestructuringCharges,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,restructuring_charge,337.0,RestructuringCharges,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,restructuring_charge,599.0,RestructuringCharges,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,restructuring_charge,309.0,RestructuringCharges,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,restructuring_charge,889.0,RestructuringCharges,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,restructuring_cash,1082.0,PaymentsForRestructuring,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,restructuring_cash,760.0,PaymentsForRestructuring,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,restructuring_cash,722.0,PaymentsForRestructuring,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,restructuring_cash,887.0,PaymentsForRestructuring,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,restructuring_cash,461.0,PaymentsForRestructuring,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,restructuring_cash,779.0,PaymentsForRestructuring,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,restructuring_cash,608.0,PaymentsForRestructuring,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,restructuring_cash,449.0,PaymentsForRestructuring,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2023-12-31,restructuring_cash,410.0,PaymentsForRestructuring,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,restructuring_cash,445.0,PaymentsForRestructuring,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2015-12-31,other_noncash,-874.0,OtherNoncashIncomeExpense,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,other_noncash,-213.0,OtherNoncashIncomeExpense,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,other_noncash,-190.0,OtherNoncashIncomeExpense,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,other_noncash,-978.0,OtherNoncashIncomeExpense,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,other_noncash,-354.0,OtherNoncashIncomeExpense,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,other_noncash,-1294.0,OtherNoncashIncomeExpense,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,other_noncash,-805.0,OtherNoncashIncomeExpense,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,other_noncash,-1301.0,OtherNoncashIncomeExpense,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,other_noncash,-355.0,OtherNoncashIncomeExpense,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,other_noncash,-510.0,OtherNoncashIncomeExpense,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,other_noncash,-511.0,OtherNoncashIncomeExpense,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,change_receivables,480.0,IncreaseDecreaseInAccountsReceivable,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,change_receivables,619.0,IncreaseDecreaseInAccountsReceivable,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,change_receivables,-297.0,IncreaseDecreaseInAccountsReceivable,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,change_receivables,418.0,IncreaseDecreaseInAccountsReceivable,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,change_receivables,-92.0,IncreaseDecreaseInAccountsReceivable,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,change_receivables,1002.0,IncreaseDecreaseInAccountsReceivable,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,change_receivables,2033.0,IncreaseDecreaseInAccountsReceivable,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,change_receivables,644.0,IncreaseDecreaseInAccountsReceivable,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,change_receivables,1148.0,IncreaseDecreaseInAccountsReceivable,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,change_receivables,244.0,IncreaseDecreaseInAccountsReceivable,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,change_receivables,1090.0,IncreaseDecreaseInAccountsReceivable,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,change_inventories,-805.0,IncreaseDecreaseInInventories,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,change_inventories,-206.0,IncreaseDecreaseInInventories,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,change_inventories,145.0,IncreaseDecreaseInInventories,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,change_inventories,911.0,IncreaseDecreaseInInventories,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,change_inventories,473.0,IncreaseDecreaseInInventories,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,change_inventories,895.0,IncreaseDecreaseInInventories,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,change_inventories,674.0,IncreaseDecreaseInInventories,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,change_inventories,161.0,IncreaseDecreaseInInventories,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,change_inventories,816.0,IncreaseDecreaseInInventories,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,change_inventories,835.0,IncreaseDecreaseInInventories,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,change_inventories,1180.0,IncreaseDecreaseInInventories,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,change_payables,-37.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,change_payables,278.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,change_payables,254.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,change_payables,230.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,change_payables,443.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,change_payables,684.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,change_payables,405.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,change_payables,-289.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,change_payables,-380.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,change_payables,182.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,change_payables,110.0,IncreaseDecreaseInAccountsPayableTrade,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,change_accrued_taxes,-266.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,change_accrued_taxes,124.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,change_accrued_taxes,-3291.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,change_accrued_taxes,827.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,change_accrued_taxes,-1889.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,change_accrued_taxes,814.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,change_accrued_taxes,-540.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,change_accrued_taxes,380.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,change_accrued_taxes,214.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,change_accrued_taxes,1023.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,change_accrued_taxes,137.0,IncreaseDecreaseInAccruedIncomeTaxesPayable,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,change_accrued_liabilities,-8.0,IncreaseDecreaseInAccruedLiabilities,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,change_accrued_liabilities,-2018.0,IncreaseDecreaseInAccruedLiabilities,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,change_accrued_liabilities,-922.0,IncreaseDecreaseInAccruedLiabilities,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,change_accrued_liabilities,-341.0,IncreaseDecreaseInAccruedLiabilities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,change_accrued_liabilities,413.0,IncreaseDecreaseInAccruedLiabilities,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,change_accrued_liabilities,-1152.0,IncreaseDecreaseInAccruedLiabilities,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,change_accrued_liabilities,277.0,IncreaseDecreaseInAccruedLiabilities,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,change_accrued_liabilities,-50.0,IncreaseDecreaseInAccruedLiabilities,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,change_accrued_liabilities,1783.0,IncreaseDecreaseInAccruedLiabilities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,change_accrued_liabilities,-2328.0,IncreaseDecreaseInAccruedLiabilities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,change_accrued_liabilities,-1841.0,IncreaseDecreaseInAccruedLiabilities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,change_other_operating_capital,5.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,change_other_operating_capital,-237.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,change_other_operating_capital,1087.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,change_other_operating_capital,674.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,change_other_operating_capital,-70.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,change_other_operating_capital,2433.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,change_other_operating_capital,1758.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,change_other_operating_capital,1473.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,change_other_operating_capital,2314.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,change_other_operating_capital,1416.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,change_other_operating_capital,3307.0,IncreaseDecreaseInOtherOperatingCapitalNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,change_other_operating_liabilities,-277.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,change_other_operating_liabilities,-809.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,change_other_operating_liabilities,-123.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,change_other_operating_liabilities,-266.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,change_other_operating_liabilities,-733.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,change_other_operating_liabilities,-617.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,change_other_operating_liabilities,484.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,change_other_operating_liabilities,-545.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,change_other_operating_liabilities,456.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,change_other_operating_liabilities,-49.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,change_other_operating_liabilities,195.0,IncreaseDecreaseInOtherOperatingLiabilities,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,capex,4448.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,capex,4388.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,capex,3863.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,capex,3372.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,capex,4112.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,acquisition_business_combinations,146.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,acquisition_business_combinations,780.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,acquisition_business_combinations,396.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,acquisition_business_combinations,431.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,acquisition_business_combinations,294.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,acquisition_business_combinations,1365.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,acquisition_business_combinations,179.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,acquisition_business_combinations,0.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,acquisition_business_combinations,0.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,acquisition_business_combinations,0.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,acquisition_business_combinations,10042.0,PaymentsToAcquireBusinessesNetOfCashAcquired,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,debt_issued,0.0,ProceedsFromIssuanceOfDebt,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,debt_issued,5939.0,ProceedsFromIssuanceOfDebt,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,debt_issued,3599.0,ProceedsFromIssuanceOfDebt,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,debt_issued,13880.0,ProceedsFromIssuanceOfDebt,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,debt_repaid,2906.0,RepaymentsOfLongTermDebt,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,debt_repaid,2386.0,RepaymentsOfLongTermDebt,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,debt_repaid,1103.0,RepaymentsOfLongTermDebt,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,debt_repaid,4287.0,RepaymentsOfLongTermDebt,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,debt_repaid,0.0,RepaymentsOfLongTermDebt,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,debt_repaid,1957.0,RepaymentsOfLongTermDebt,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,debt_repaid,2319.0,RepaymentsOfLongTermDebt,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,debt_repaid,2251.0,RepaymentsOfLongTermDebt,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,debt_repaid,1755.0,RepaymentsOfLongTermDebt,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,debt_repaid,1290.0,RepaymentsOfLongTermDebt,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,debt_repaid,2503.0,RepaymentsOfLongTermDebt,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,dividends_paid,5117.0,PaymentsOfDividendsCommonStock,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,dividends_paid,5124.0,PaymentsOfDividendsCommonStock,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,dividends_paid,5167.0,PaymentsOfDividendsCommonStock,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,dividends_paid,5172.0,PaymentsOfDividendsCommonStock,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,dividends_paid,5695.0,PaymentsOfDividendsCommonStock,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,dividends_paid,6215.0,PaymentsOfDividendsCommonStock,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,dividends_paid,6610.0,PaymentsOfDividendsCommonStock,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,dividends_paid,7012.0,PaymentsOfDividendsCommonStock,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,dividends_paid,7445.0,PaymentsOfDividendsCommonStock,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,dividends_paid,7840.0,PaymentsOfDividendsCommonStock,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,dividends_paid,8176.0,PaymentsOfDividendsCommonStock,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,buybacks,4186.0,PaymentsForRepurchaseOfCommonStock,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,buybacks,3434.0,PaymentsForRepurchaseOfCommonStock,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,buybacks,4014.0,PaymentsForRepurchaseOfCommonStock,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,buybacks,9091.0,PaymentsForRepurchaseOfCommonStock,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,buybacks,4780.0,PaymentsForRepurchaseOfCommonStock,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,buybacks,1281.0,PaymentsForRepurchaseOfCommonStock,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,buybacks,840.0,PaymentsForRepurchaseOfCommonStock,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,buybacks,0.0,PaymentsForRepurchaseOfCommonStock,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,buybacks,1346.0,PaymentsForRepurchaseOfCommonStock,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,buybacks,1306.0,PaymentsForRepurchaseOfCommonStock,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,buybacks,5084.0,PaymentsForRepurchaseOfCommonStock,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2019-12-31,operating_lease_cost,333.0,OperatingLeaseCost,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,operating_lease_cost,340.0,OperatingLeaseCost,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,operating_lease_cost,343.0,OperatingLeaseCost,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,operating_lease_cost,334.0,OperatingLeaseCost,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,operating_lease_cost,339.0,OperatingLeaseCost,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,operating_lease_cost,348.0,OperatingLeaseCost,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,operating_lease_cost,423.0,OperatingLeaseCost,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2019-12-31,operating_lease_payments,275.0,OperatingLeasePayments,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,operating_lease_payments,334.0,OperatingLeasePayments,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,operating_lease_payments,340.0,OperatingLeasePayments,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,operating_lease_payments,335.0,OperatingLeasePayments,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,operating_lease_payments,347.0,OperatingLeasePayments,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,operating_lease_payments,357.0,OperatingLeasePayments,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,operating_lease_payments,349.0,OperatingLeasePayments,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,cash,8524.0,CashAndCashEquivalentsAtCarryingValue,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,cash,6515.0,CashAndCashEquivalentsAtCarryingValue,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,cash,6092.0,CashAndCashEquivalentsAtCarryingValue,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,cash,7965.0,CashAndCashEquivalentsAtCarryingValue,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,cash,9676.0,CashAndCashEquivalentsAtCarryingValue,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,cash,8050.0,CashAndCashEquivalentsAtCarryingValue,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,cash,8096.0,CashAndCashEquivalentsAtCarryingValue,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,cash,12694.0,CashAndCashEquivalentsAtCarryingValue,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,cash,6841.0,CashAndCashEquivalentsAtCarryingValue,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,cash,13242.0,CashAndCashEquivalentsAtCarryingValue,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,cash,14565.0,CashAndCashEquivalentsAtCarryingValue,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,assets,101677.0,Assets,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,assets,95377.0,Assets,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,assets,87872.0,Assets,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,assets,82637.0,Assets,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,assets,84397.0,Assets,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,assets,91588.0,Assets,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,assets,105694.0,Assets,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,assets,109160.0,Assets,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,assets,106675.0,Assets,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,assets,117106.0,Assets,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,assets,136866.0,Assets,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,assets_current,29751.0,AssetsCurrent,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,assets_current,30614.0,AssetsCurrent,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,assets_current,24766.0,AssetsCurrent,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,assets_current,25875.0,AssetsCurrent,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,assets_current,27483.0,AssetsCurrent,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,assets_current,27764.0,AssetsCurrent,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,assets_current,30266.0,AssetsCurrent,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,assets_current,35722.0,AssetsCurrent,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,assets_current,32168.0,AssetsCurrent,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,assets_current,38782.0,AssetsCurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,assets_current,43516.0,AssetsCurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,liabilities_current,19201.0,LiabilitiesCurrent,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,liabilities_current,17204.0,LiabilitiesCurrent,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,liabilities_current,18614.0,LiabilitiesCurrent,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,liabilities_current,22206.0,LiabilitiesCurrent,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,liabilities_current,22220.0,LiabilitiesCurrent,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,liabilities_current,27327.0,LiabilitiesCurrent,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,liabilities_current,23872.0,LiabilitiesCurrent,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,liabilities_current,24239.0,LiabilitiesCurrent,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,liabilities_current,25694.0,LiabilitiesCurrent,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,liabilities_current,28420.0,LiabilitiesCurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,liabilities_current,28327.0,LiabilitiesCurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,stockholders_equity,44676.0,StockholdersEquity,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,stockholders_equity,40088.0,StockholdersEquity,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,stockholders_equity,34336.0,StockholdersEquity,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,stockholders_equity,26701.0,StockholdersEquity,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,stockholders_equity,25907.0,StockholdersEquity,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,stockholders_equity,25317.0,StockholdersEquity,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,stockholders_equity,38184.0,StockholdersEquity,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,stockholders_equity,45991.0,StockholdersEquity,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,stockholders_equity,37581.0,StockholdersEquity,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,stockholders_equity,46313.0,StockholdersEquity,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,stockholders_equity,52606.0,StockholdersEquity,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,equity_including_nci,44767.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,equity_including_nci,40308.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2017-12-31,equity_including_nci,34569.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2018-12-31,equity_including_nci,26882.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,equity_including_nci,26001.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2020-12-31,equity_including_nci,25404.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2021-12-31,equity_including_nci,38257.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2022-12-31,equity_including_nci,46058.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2023-12-31,equity_including_nci,37635.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,equity_including_nci,46372.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,equity_including_nci,52662.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,treasury_stock,57109.0,TreasuryStockCommonValue,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,treasury_stock,56489.0,TreasuryStockCommonValue,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,treasury_stock,57450.0,TreasuryStockCommonValue,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,treasury_stock,58303.0,TreasuryStockCommonValue,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,treasury_stock,62999.0,TreasuryStockCommonValue,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,ppe_net,12507.0,PropertyPlantAndEquipmentNet,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,ppe_net,12026.0,PropertyPlantAndEquipmentNet,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,ppe_net,12439.0,PropertyPlantAndEquipmentNet,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,ppe_net,13291.0,PropertyPlantAndEquipmentNet,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,ppe_net,14297.0,PropertyPlantAndEquipmentNet,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,ppe_net,17000.0,PropertyPlantAndEquipmentNet,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,ppe_net,19279.0,PropertyPlantAndEquipmentNet,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,ppe_net,21422.0,PropertyPlantAndEquipmentNet,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,ppe_net,23051.0,PropertyPlantAndEquipmentNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,ppe_net,23779.0,PropertyPlantAndEquipmentNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,ppe_net,25316.0,PropertyPlantAndEquipmentNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,ppe_gross,28430.0,PropertyPlantAndEquipmentGross,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,ppe_gross,27775.0,PropertyPlantAndEquipmentGross,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,ppe_gross,29041.0,PropertyPlantAndEquipmentGross,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,ppe_gross,29615.0,PropertyPlantAndEquipmentGross,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,ppe_gross,32739.0,PropertyPlantAndEquipmentGross,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,ppe_gross,35162.0,PropertyPlantAndEquipmentGross,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,ppe_gross,37471.0,PropertyPlantAndEquipmentGross,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,ppe_gross,39407.0,PropertyPlantAndEquipmentGross,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,ppe_gross,41317.0,PropertyPlantAndEquipmentGross,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,ppe_gross,42934.0,PropertyPlantAndEquipmentGross,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,ppe_gross,47230.0,PropertyPlantAndEquipmentGross,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,goodwill,17723.0,Goodwill,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2016-12-31,goodwill,18162.0,Goodwill,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,goodwill,18284.0,Goodwill,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2018-12-31,goodwill,18253.0,Goodwill,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2019-12-31,goodwill,18069.0,Goodwill,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,goodwill,18882.0,Goodwill,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2021-12-31,goodwill,21264.0,Goodwill,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2022-12-31,goodwill,21204.0,Goodwill,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2023-12-31,goodwill,21197.0,Goodwill,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2024-12-31,goodwill,21668.0,Goodwill,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,goodwill,21579.0,Goodwill,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,intangibles_net,22602.0,IntangibleAssetsNetExcludingGoodwill,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,intangibles_net,17305.0,IntangibleAssetsNetExcludingGoodwill,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,intangibles_net,14183.0,IntangibleAssetsNetExcludingGoodwill,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,intangibles_net,13104.0,IntangibleAssetsNetExcludingGoodwill,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,intangibles_net,14196.0,IntangibleAssetsNetExcludingGoodwill,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,intangibles_net,14101.0,IntangibleAssetsNetExcludingGoodwill,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,intangibles_net,22933.0,IntangibleAssetsNetExcludingGoodwill,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,intangibles_net,20269.0,IntangibleAssetsNetExcludingGoodwill,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,intangibles_net,18011.0,IntangibleAssetsNetExcludingGoodwill,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,intangibles_net,16370.0,IntangibleAssetsNetExcludingGoodwill,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,intangibles_net,26681.0,IntangibleAssetsNetExcludingGoodwill,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,other_assets_noncurrent,9528.0,OtherAssetsNoncurrent,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,other_assets_noncurrent,11996.0,OtherAssetsNoncurrent,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,other_assets_noncurrent,16044.0,OtherAssetsNoncurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,other_assets_noncurrent,18818.0,OtherAssetsNoncurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,deferred_tax_assets_net,2952.0,DeferredTaxAssetsNet,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,deferred_tax_assets_net,3109.0,DeferredTaxAssetsNet,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,deferred_tax_assets_net,1995.0,DeferredTaxAssetsNet,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,deferred_tax_assets_net,1770.0,DeferredTaxAssetsNet,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,deferred_tax_assets_net,2251.0,DeferredTaxAssetsNet,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,deferred_tax_assets_net,2433.0,DeferredTaxAssetsNet,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,deferred_tax_assets_net,2270.0,DeferredTaxAssetsNet,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,deferred_tax_assets_net,3015.0,DeferredTaxAssetsNet,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,deferred_tax_assets_net,4055.0,DeferredTaxAssetsNet,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,deferred_tax_assets_net,5270.0,DeferredTaxAssetsNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,deferred_tax_assets_net,6733.0,DeferredTaxAssetsNet,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,investments_noncurrent,13039.0,MarketableSecuritiesNoncurrent,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,investments_noncurrent,11416.0,MarketableSecuritiesNoncurrent,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,investments_noncurrent,12125.0,MarketableSecuritiesNoncurrent,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,investments_noncurrent,6233.0,MarketableSecuritiesNoncurrent,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,investments_noncurrent,1469.0,MarketableSecuritiesNoncurrent,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,investments_noncurrent,785.0,MarketableSecuritiesNoncurrent,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,investments_noncurrent,370.0,MarketableSecuritiesNoncurrent,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,investments_noncurrent,1015.0,MarketableSecuritiesNoncurrent,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,investments_noncurrent,252.0,MarketableSecuritiesNoncurrent,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,investments_noncurrent,910.0,Investments,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,investments_noncurrent,956.0,Investments,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,other_liabilities_noncurrent,7345.0,OtherLiabilitiesNoncurrent,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,other_liabilities_noncurrent,8514.0,OtherLiabilitiesNoncurrent,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,other_liabilities_noncurrent,11117.0,OtherLiabilitiesNoncurrent,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,other_liabilities_noncurrent,12041.0,OtherLiabilitiesNoncurrent,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,other_liabilities_noncurrent,11970.0,OtherLiabilitiesNoncurrent,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,other_liabilities_noncurrent,12306.0,OtherLiabilitiesNoncurrent,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,other_liabilities_noncurrent,9434.0,OtherLiabilitiesNoncurrent,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,other_liabilities_noncurrent,8323.0,OtherLiabilitiesNoncurrent,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,other_liabilities_noncurrent,8792.0,OtherLiabilitiesNoncurrent,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,other_liabilities_noncurrent,6465.0,OtherLiabilitiesNoncurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,other_liabilities_noncurrent,7688.0,OtherLiabilitiesNoncurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,accrued_income_taxes_current,1560.0,AccruedIncomeTaxesCurrent,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,accrued_income_taxes_current,2239.0,AccruedIncomeTaxesCurrent,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,accrued_income_taxes_current,708.0,AccruedIncomeTaxesCurrent,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,accrued_income_taxes_current,1971.0,AccruedIncomeTaxesCurrent,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,accrued_income_taxes_current,736.0,AccruedIncomeTaxesCurrent,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,accrued_income_taxes_current,1597.0,AccruedIncomeTaxesCurrent,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,accrued_income_taxes_current,1224.0,AccruedIncomeTaxesCurrent,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,accrued_income_taxes_current,1986.0,AccruedIncomeTaxesCurrent,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,accrued_income_taxes_current,2649.0,AccruedIncomeTaxesCurrent,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,accrued_income_taxes_current,3914.0,AccruedIncomeTaxesCurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,accrued_income_taxes_current,4726.0,AccruedIncomeTaxesCurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,debt_current,2583.0,DebtCurrent,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,debt_current,568.0,DebtCurrent,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,debt_current,3057.0,DebtCurrent,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,debt_current,5308.0,DebtCurrent,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,debt_current,3610.0,DebtCurrent,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,debt_current,6431.0,DebtCurrent,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,debt_current,2412.0,DebtCurrent,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,debt_current,1946.0,DebtCurrent,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,debt_current,1372.0,DebtCurrent,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,debt_current,2649.0,DebtCurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,debt_current,2589.0,DebtCurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,debt_longterm,23829.0,LongTermDebtNoncurrent,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,debt_longterm,24274.0,LongTermDebtNoncurrent,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,debt_longterm,21353.0,LongTermDebtNoncurrent,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,debt_longterm,19806.0,LongTermDebtNoncurrent,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,debt_longterm,22736.0,LongTermDebtNoncurrent,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,debt_longterm,25360.0,LongTermDebtNoncurrent,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,debt_longterm,30690.0,LongTermDebtNoncurrent,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,debt_longterm,28745.0,LongTermDebtNoncurrent,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,debt_longterm,33683.0,LongTermDebtNoncurrent,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,debt_longterm,34462.0,LongTermDebtNoncurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,debt_longterm,46750.0,LongTermDebtNoncurrent,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2015-12-31,debt_fair_value,27000.0,DebtInstrumentFairValue,10-K,2017-02-28
+MRK,"Merck & Co., Inc.",2016-12-31,debt_fair_value,25700.0,DebtInstrumentFairValue,10-K,2018-02-27
+MRK,"Merck & Co., Inc.",2017-12-31,debt_fair_value,25600.0,DebtInstrumentFairValue,10-K,2019-02-27
+MRK,"Merck & Co., Inc.",2018-12-31,debt_fair_value,25600.0,DebtInstrumentFairValue,10-K,2020-02-26
+MRK,"Merck & Co., Inc.",2019-12-31,debt_fair_value,28800.0,DebtInstrumentFairValue,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,debt_fair_value,36000.0,DebtInstrumentFairValue,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,debt_fair_value,35700.0,DebtInstrumentFairValue,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,debt_fair_value,26700.0,DebtInstrumentFairValue,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,debt_fair_value,32000.0,DebtInstrumentFairValue,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,debt_fair_value,32600.0,DebtInstrumentFairValue,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,debt_fair_value,45600.0,DebtInstrumentFairValue,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2019-12-31,operating_lease_liability,1004.0,OperatingLeaseLiability,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,operating_lease_liability,1626.0,OperatingLeaseLiability,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,operating_lease_liability,1529.0,OperatingLeaseLiability,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,operating_lease_liability,1294.0,OperatingLeaseLiability,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,operating_lease_liability,1213.0,OperatingLeaseLiability,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,operating_lease_liability,1159.0,OperatingLeaseLiability,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,operating_lease_liability,1195.0,OperatingLeaseLiability,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2019-12-31,operating_lease_rou_asset,1073.0,OperatingLeaseRightOfUseAsset,10-K,2021-02-25
+MRK,"Merck & Co., Inc.",2020-12-31,operating_lease_rou_asset,1688.0,OperatingLeaseRightOfUseAsset,10-K,2022-02-25
+MRK,"Merck & Co., Inc.",2021-12-31,operating_lease_rou_asset,1586.0,OperatingLeaseRightOfUseAsset,10-K,2023-02-24
+MRK,"Merck & Co., Inc.",2022-12-31,operating_lease_rou_asset,1346.0,OperatingLeaseRightOfUseAsset,10-K,2024-02-26
+MRK,"Merck & Co., Inc.",2023-12-31,operating_lease_rou_asset,1437.0,OperatingLeaseRightOfUseAsset,10-K,2025-02-25
+MRK,"Merck & Co., Inc.",2024-12-31,operating_lease_rou_asset,1370.0,OperatingLeaseRightOfUseAsset,10-K,2026-02-24
+MRK,"Merck & Co., Inc.",2025-12-31,operating_lease_rou_asset,1507.0,OperatingLeaseRightOfUseAsset,10-K,2026-02-24
+CAT,CATERPILLAR INC,2015-12-31,revenue,47011.0,Revenues,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,revenue,38537.0,Revenues,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,revenue,45462.0,Revenues,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,revenue,54722.0,Revenues,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,revenue,53800.0,Revenues,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,revenue,41748.0,Revenues,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,revenue,50971.0,Revenues,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,revenue,59427.0,Revenues,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,revenue,67060.0,Revenues,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,revenue,64809.0,Revenues,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,revenue,67589.0,Revenues,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,operating_income,3785.0,OperatingIncomeLoss,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,operating_income,1162.0,OperatingIncomeLoss,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,operating_income,4460.0,OperatingIncomeLoss,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,operating_income,8293.0,OperatingIncomeLoss,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,operating_income,8290.0,OperatingIncomeLoss,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,operating_income,4553.0,OperatingIncomeLoss,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,operating_income,6878.0,OperatingIncomeLoss,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,operating_income,7904.0,OperatingIncomeLoss,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,operating_income,12966.0,OperatingIncomeLoss,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,operating_income,13072.0,OperatingIncomeLoss,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,operating_income,11151.0,OperatingIncomeLoss,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,tax_expense,916.0,IncomeTaxExpenseBenefit,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,tax_expense,192.0,IncomeTaxExpenseBenefit,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,tax_expense,3339.0,IncomeTaxExpenseBenefit,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,tax_expense,1698.0,IncomeTaxExpenseBenefit,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,tax_expense,1746.0,IncomeTaxExpenseBenefit,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,tax_expense,1006.0,IncomeTaxExpenseBenefit,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,tax_expense,1742.0,IncomeTaxExpenseBenefit,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,tax_expense,2067.0,IncomeTaxExpenseBenefit,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,tax_expense,2781.0,IncomeTaxExpenseBenefit,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,tax_expense,2629.0,IncomeTaxExpenseBenefit,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,tax_expense,2768.0,IncomeTaxExpenseBenefit,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,net_income,2512.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,net_income,-67.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,net_income,754.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,net_income,6147.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,net_income,6093.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,net_income,2998.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,net_income,6489.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,net_income,6705.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,net_income,10335.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,net_income,10792.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,net_income,8884.0,NetIncomeLossAvailableToCommonStockholdersBasic,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,pretax_income_alt,3439.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,pretax_income_alt,139.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,pretax_income_alt,4082.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,pretax_income_alt,7822.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,pretax_income_alt,7812.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,pretax_income_alt,3995.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,pretax_income_alt,8204.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,pretax_income_alt,8752.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,pretax_income_alt,13050.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,pretax_income_alt,13373.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,pretax_income_alt,11541.0,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,income_taxes_paid,1143.0,IncomeTaxesPaid,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,income_taxes_paid,522.0,IncomeTaxesPaid,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,income_taxes_paid,1404.0,IncomeTaxesPaid,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,income_taxes_paid,1429.0,IncomeTaxesPaid,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,income_taxes_paid,1847.0,IncomeTaxesPaid,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,income_taxes_paid,1311.0,IncomeTaxesPaid,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,income_taxes_paid,1759.0,IncomeTaxesPaid,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,income_taxes_paid,3076.0,IncomeTaxesPaid,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,income_taxes_paid,2949.0,IncomeTaxesPaid,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,income_taxes_paid,3126.0,IncomeTaxesPaid,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,income_taxes_paid,2206.0,IncomeTaxesPaid,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,deferred_tax_expense,-307.0,DeferredIncomeTaxExpenseBenefit,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,deferred_tax_expense,-431.0,DeferredIncomeTaxExpenseBenefit,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,deferred_tax_expense,1213.0,DeferredIncomeTaxExpenseBenefit,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,deferred_tax_expense,220.0,DeferredIncomeTaxExpenseBenefit,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,deferred_tax_expense,28.0,DeferredIncomeTaxExpenseBenefit,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,deferred_tax_expense,-74.0,DeferredIncomeTaxExpenseBenefit,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,deferred_tax_expense,-383.0,DeferredIncomeTaxExpenseBenefit,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,deferred_tax_expense,-377.0,DeferredIncomeTaxExpenseBenefit,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,deferred_tax_expense,-592.0,DeferredIncomeTaxExpenseBenefit,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,deferred_tax_expense,-621.0,DeferredIncomeTaxExpenseBenefit,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,deferred_tax_expense,465.0,DeferredIncomeTaxExpenseBenefit,10-K,2026-02-13
+CAT,CATERPILLAR INC,2017-12-31,cfo,5706.0,NetCashProvidedByUsedInOperatingActivities,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,cfo,6558.0,NetCashProvidedByUsedInOperatingActivities,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,cfo,6912.0,NetCashProvidedByUsedInOperatingActivities,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,cfo,6327.0,NetCashProvidedByUsedInOperatingActivities,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,cfo,7198.0,NetCashProvidedByUsedInOperatingActivities,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,cfo,7766.0,NetCashProvidedByUsedInOperatingActivities,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,cfo,12885.0,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,cfo,12035.0,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,cfo,11739.0,NetCashProvidedByUsedInOperatingActivities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2017-12-31,cfi,-966.0,NetCashProvidedByUsedInInvestingActivities,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,cfi,-3212.0,NetCashProvidedByUsedInInvestingActivities,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,cfi,-1928.0,NetCashProvidedByUsedInInvestingActivities,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,cfi,-1485.0,NetCashProvidedByUsedInInvestingActivities,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,cfi,-3084.0,NetCashProvidedByUsedInInvestingActivities,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,cfi,-2541.0,NetCashProvidedByUsedInInvestingActivities,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,cfi,-5871.0,NetCashProvidedByUsedInInvestingActivities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,cfi,-2453.0,NetCashProvidedByUsedInInvestingActivities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,cfi,-4707.0,NetCashProvidedByUsedInInvestingActivities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2017-12-31,cff,-3657.0,NetCashProvidedByUsedInFinancingActivities,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,cff,-3650.0,NetCashProvidedByUsedInFinancingActivities,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,cff,-4538.0,NetCashProvidedByUsedInFinancingActivities,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,cff,-3755.0,NetCashProvidedByUsedInFinancingActivities,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,cff,-4188.0,NetCashProvidedByUsedInFinancingActivities,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,cff,-7281.0,NetCashProvidedByUsedInFinancingActivities,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,cff,-6932.0,NetCashProvidedByUsedInFinancingActivities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,cff,-9565.0,NetCashProvidedByUsedInFinancingActivities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,cff,-3899.0,NetCashProvidedByUsedInFinancingActivities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,depreciation,2705.0,Depreciation,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,depreciation,2707.0,Depreciation,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,depreciation,2555.0,Depreciation,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,depreciation,2435.0,Depreciation,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,depreciation,2253.0,Depreciation,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,depreciation,2122.0,Depreciation,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,depreciation,2050.0,Depreciation,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,depreciation,1937.0,Depreciation,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,depreciation,1929.0,Depreciation,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,depreciation,1983.0,Depreciation,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,depreciation,2093.0,Depreciation,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,depreciation_amortization,3046.0,DepreciationDepletionAndAmortization,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,depreciation_amortization,3034.0,DepreciationDepletionAndAmortization,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,depreciation_amortization,2877.0,DepreciationDepletionAndAmortization,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,depreciation_amortization,2766.0,DepreciationDepletionAndAmortization,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,depreciation_amortization,2577.0,DepreciationDepletionAndAmortization,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,depreciation_amortization,2432.0,DepreciationDepletionAndAmortization,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,depreciation_amortization,2352.0,DepreciationDepletionAndAmortization,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,depreciation_amortization,2219.0,DepreciationDepletionAndAmortization,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,depreciation_amortization,2144.0,DepreciationDepletionAndAmortization,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,depreciation_amortization,2153.0,DepreciationDepletionAndAmortization,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,depreciation_amortization,2262.0,DepreciationDepletionAndAmortization,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,restructuring_charge,898.0,RestructuringCharges,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,restructuring_charge,1019.0,RestructuringCharges,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,restructuring_charge,1256.0,RestructuringCharges,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,restructuring_charge,386.0,RestructuringCharges,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,restructuring_charge,236.0,RestructuringCharges,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,restructuring_charge,354.0,RestructuringCharges,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,restructuring_charge,90.0,RestructuringCharges,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,restructuring_charge,299.0,RestructuringCharges,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,restructuring_charge,780.0,RestructuringCharges,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,restructuring_charge,359.0,RestructuringCharges,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,restructuring_charge,448.0,RestructuringCharges,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,goodwill_impairment,0.0,GoodwillImpairmentLoss,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,goodwill_impairment,595.0,GoodwillImpairmentLoss,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,goodwill_impairment,0.0,GoodwillImpairmentLoss,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,goodwill_impairment,0.0,GoodwillImpairmentLoss,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,goodwill_impairment,0.0,GoodwillImpairmentLoss,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,goodwill_impairment,0.0,GoodwillImpairmentLoss,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,goodwill_impairment,0.0,GoodwillImpairmentLoss,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,goodwill_impairment,925.0,GoodwillImpairmentLoss,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,goodwill_impairment,0.0,GoodwillImpairmentLoss,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,goodwill_impairment,0.0,GoodwillImpairmentLoss,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,goodwill_impairment,0.0,GoodwillImpairmentLoss,10-K,2026-02-13
+CAT,CATERPILLAR INC,2018-12-31,capex_plant,1276.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,capex_plant,1056.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,capex_plant,978.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,capex_plant,1093.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,capex_plant,1296.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,capex_plant,1597.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,capex_plant,1988.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,capex_plant,2821.0,PaymentsToAcquirePropertyPlantAndEquipment,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,finance_receivables_acquired,9929.0,PaymentsToAcquireFinanceReceivables,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,finance_receivables_acquired,9339.0,PaymentsToAcquireFinanceReceivables,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,finance_receivables_acquired,11953.0,PaymentsToAcquireFinanceReceivables,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,finance_receivables_acquired,12183.0,PaymentsToAcquireFinanceReceivables,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,finance_receivables_acquired,12777.0,PaymentsToAcquireFinanceReceivables,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,finance_receivables_acquired,12385.0,PaymentsToAcquireFinanceReceivables,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,finance_receivables_acquired,13002.0,PaymentsToAcquireFinanceReceivables,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,finance_receivables_acquired,13239.0,PaymentsToAcquireFinanceReceivables,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,finance_receivables_acquired,15161.0,PaymentsToAcquireFinanceReceivables,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,finance_receivables_acquired,15409.0,PaymentsToAcquireFinanceReceivables,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,finance_receivables_acquired,15329.0,PaymentsToAcquireFinanceReceivables,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,finance_receivables_collected,9247.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,finance_receivables_collected,9369.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,finance_receivables_collected,12018.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,finance_receivables_collected,10901.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,finance_receivables_collected,12183.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,finance_receivables_collected,12646.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,finance_receivables_collected,12430.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,finance_receivables_collected,13177.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,finance_receivables_collected,14034.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,finance_receivables_collected,13608.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,finance_receivables_collected,13515.0,ProceedsFromCollectionOfFinanceReceivables,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,dividends_paid,1757.0,PaymentsOfDividendsCommonStock,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,dividends_paid,1799.0,PaymentsOfDividendsCommonStock,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,dividends_paid,1831.0,PaymentsOfDividendsCommonStock,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,dividends_paid,1951.0,PaymentsOfDividendsCommonStock,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,dividends_paid,2132.0,PaymentsOfDividendsCommonStock,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,dividends_paid,2243.0,PaymentsOfDividendsCommonStock,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,dividends_paid,2332.0,PaymentsOfDividendsCommonStock,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,dividends_paid,2440.0,PaymentsOfDividendsCommonStock,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,dividends_paid,2563.0,PaymentsOfDividendsCommonStock,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,dividends_paid,2646.0,PaymentsOfDividendsCommonStock,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,dividends_paid,2749.0,PaymentsOfDividendsCommonStock,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,buybacks,2025.0,PaymentsForRepurchaseOfCommonStock,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,buybacks,0.0,PaymentsForRepurchaseOfCommonStock,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,buybacks,0.0,PaymentsForRepurchaseOfCommonStock,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,buybacks,3798.0,PaymentsForRepurchaseOfCommonStock,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,buybacks,4047.0,PaymentsForRepurchaseOfCommonStock,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,buybacks,1130.0,PaymentsForRepurchaseOfCommonStock,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,buybacks,2668.0,PaymentsForRepurchaseOfCommonStock,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,buybacks,4230.0,PaymentsForRepurchaseOfCommonStock,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,buybacks,4975.0,PaymentsForRepurchaseOfCommonStock,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,buybacks,7697.0,PaymentsForRepurchaseOfCommonStock,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,buybacks,5190.0,PaymentsForRepurchaseOfCommonStock,10-K,2026-02-13
+CAT,CATERPILLAR INC,2020-12-31,cash,9352.0,CashAndCashEquivalentsAtCarryingValue,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,cash,9254.0,CashAndCashEquivalentsAtCarryingValue,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,cash,7004.0,CashAndCashEquivalentsAtCarryingValue,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,cash,6978.0,CashAndCashEquivalentsAtCarryingValue,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,cash,6889.0,CashAndCashEquivalentsAtCarryingValue,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,cash,9980.0,CashAndCashEquivalentsAtCarryingValue,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,assets,78342.0,Assets,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,assets,74704.0,Assets,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,assets,76962.0,Assets,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,assets,78509.0,Assets,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,assets,78453.0,Assets,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,assets,78324.0,Assets,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,assets,82793.0,Assets,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,assets,81943.0,Assets,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,assets,87476.0,Assets,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,assets,87764.0,Assets,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,assets,98585.0,Assets,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,assets_current,33508.0,AssetsCurrent,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,assets_current,31967.0,AssetsCurrent,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,assets_current,36244.0,AssetsCurrent,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,assets_current,38603.0,AssetsCurrent,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,assets_current,39193.0,AssetsCurrent,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,assets_current,39464.0,AssetsCurrent,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,assets_current,43455.0,AssetsCurrent,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,assets_current,43785.0,AssetsCurrent,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,assets_current,46949.0,AssetsCurrent,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,assets_current,45682.0,AssetsCurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,assets_current,52485.0,AssetsCurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,liabilities_current,26242.0,LiabilitiesCurrent,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,liabilities_current,26132.0,LiabilitiesCurrent,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,liabilities_current,26931.0,LiabilitiesCurrent,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,liabilities_current,28218.0,LiabilitiesCurrent,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,liabilities_current,26621.0,LiabilitiesCurrent,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,liabilities_current,25717.0,LiabilitiesCurrent,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,liabilities_current,29847.0,LiabilitiesCurrent,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,liabilities_current,31531.0,LiabilitiesCurrent,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,liabilities_current,34728.0,LiabilitiesCurrent,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,liabilities_current,32272.0,LiabilitiesCurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,liabilities_current,36558.0,LiabilitiesCurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,liabilities,63457.0,Liabilities,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,liabilities,61491.0,Liabilities,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,liabilities,63196.0,Liabilities,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,liabilities,64429.0,Liabilities,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,liabilities,63824.0,Liabilities,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,liabilities,62946.0,Liabilities,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,liabilities,66277.0,Liabilities,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,liabilities,66052.0,Liabilities,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,liabilities,67973.0,Liabilities,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,liabilities,68270.0,Liabilities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,liabilities,77267.0,Liabilities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,equity_including_nci,14885.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2019-02-14
+CAT,CATERPILLAR INC,2016-12-31,equity_including_nci,13228.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2020-02-19
+CAT,CATERPILLAR INC,2017-12-31,equity_including_nci,13766.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2021-02-17
+CAT,CATERPILLAR INC,2018-12-31,equity_including_nci,14080.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2022-02-16
+CAT,CATERPILLAR INC,2019-12-31,equity_including_nci,14629.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2023-02-15
+CAT,CATERPILLAR INC,2020-12-31,equity_including_nci,15378.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2024-02-16
+CAT,CATERPILLAR INC,2021-12-31,equity_including_nci,16516.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2025-02-14
+CAT,CATERPILLAR INC,2022-12-31,equity_including_nci,15891.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2026-02-13
+CAT,CATERPILLAR INC,2023-12-31,equity_including_nci,19503.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,equity_including_nci,19494.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,equity_including_nci,21318.0,StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,ppe_net,16090.0,PropertyPlantAndEquipmentNet,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,ppe_net,15322.0,PropertyPlantAndEquipmentNet,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,ppe_net,13965.0,PropertyPlantAndEquipmentNet,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,ppe_net,13548.0,PropertyPlantAndEquipmentNet,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,ppe_net,12904.0,PropertyPlantAndEquipmentNet,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,ppe_net,12401.0,PropertyPlantAndEquipmentNet,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,ppe_net,12090.0,PropertyPlantAndEquipmentNet,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,ppe_net,12028.0,PropertyPlantAndEquipmentNet,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,ppe_net,12680.0,PropertyPlantAndEquipmentNet,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,ppe_net,13361.0,PropertyPlantAndEquipmentNet,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,ppe_net,15140.0,PropertyPlantAndEquipmentNet,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,ppe_gross,31977.0,PropertyPlantAndEquipmentGross,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,ppe_gross,31940.0,PropertyPlantAndEquipmentGross,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,ppe_gross,31538.0,PropertyPlantAndEquipmentGross,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,ppe_gross,29781.0,PropertyPlantAndEquipmentGross,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,ppe_gross,29217.0,PropertyPlantAndEquipmentGross,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,ppe_gross,29271.0,PropertyPlantAndEquipmentGross,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,ppe_gross,28871.0,PropertyPlantAndEquipmentGross,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,ppe_gross,28064.0,PropertyPlantAndEquipmentGross,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,ppe_gross,28623.0,PropertyPlantAndEquipmentGross,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,ppe_gross,29477.0,PropertyPlantAndEquipmentGross,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,ppe_gross,31906.0,PropertyPlantAndEquipmentGross,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,goodwill,6615.0,Goodwill,10-K,2018-02-15
+CAT,CATERPILLAR INC,2016-12-31,goodwill,6020.0,Goodwill,10-K,2019-02-14
+CAT,CATERPILLAR INC,2017-12-31,goodwill,6200.0,Goodwill,10-K,2020-02-19
+CAT,CATERPILLAR INC,2018-12-31,goodwill,6217.0,Goodwill,10-K,2021-02-17
+CAT,CATERPILLAR INC,2019-12-31,goodwill,6196.0,Goodwill,10-K,2022-02-16
+CAT,CATERPILLAR INC,2020-12-31,goodwill,6394.0,Goodwill,10-K,2023-02-15
+CAT,CATERPILLAR INC,2021-12-31,goodwill,6324.0,Goodwill,10-K,2024-02-16
+CAT,CATERPILLAR INC,2022-12-31,goodwill,5288.0,Goodwill,10-K,2025-02-14
+CAT,CATERPILLAR INC,2023-12-31,goodwill,5308.0,Goodwill,10-K,2026-02-13
+CAT,CATERPILLAR INC,2024-12-31,goodwill,5241.0,Goodwill,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,goodwill,5321.0,Goodwill,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,intangibles_net,2821.0,FiniteLivedIntangibleAssetsNet,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,intangibles_net,2349.0,FiniteLivedIntangibleAssetsNet,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,intangibles_net,2111.0,FiniteLivedIntangibleAssetsNet,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,intangibles_net,1897.0,FiniteLivedIntangibleAssetsNet,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,intangibles_net,1565.0,FiniteLivedIntangibleAssetsNet,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,intangibles_net,1308.0,FiniteLivedIntangibleAssetsNet,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,intangibles_net,1042.0,FiniteLivedIntangibleAssetsNet,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,intangibles_net,758.0,FiniteLivedIntangibleAssetsNet,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,intangibles_net,564.0,FiniteLivedIntangibleAssetsNet,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,intangibles_net,399.0,FiniteLivedIntangibleAssetsNet,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,intangibles_net,241.0,FiniteLivedIntangibleAssetsNet,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,shortterm_borrowings,6967.0,ShortTermBorrowings,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,shortterm_borrowings,7303.0,ShortTermBorrowings,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,shortterm_borrowings,4837.0,ShortTermBorrowings,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,shortterm_borrowings,5723.0,ShortTermBorrowings,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,shortterm_borrowings,5166.0,ShortTermBorrowings,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,shortterm_borrowings,2015.0,ShortTermBorrowings,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,shortterm_borrowings,5404.0,ShortTermBorrowings,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,shortterm_borrowings,5957.0,ShortTermBorrowings,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,shortterm_borrowings,4643.0,ShortTermBorrowings,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,shortterm_borrowings,4393.0,ShortTermBorrowings,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,shortterm_borrowings,5514.0,ShortTermBorrowings,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,debt_longterm,25169.0,LongTermDebtNoncurrent,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,debt_longterm,22818.0,LongTermDebtNoncurrent,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,debt_longterm,23847.0,LongTermDebtNoncurrent,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,debt_longterm,25000.0,LongTermDebtNoncurrent,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,debt_longterm,26281.0,LongTermDebtNoncurrent,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,debt_longterm,25999.0,LongTermDebtNoncurrent,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,debt_longterm,26033.0,LongTermDebtNoncurrent,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,debt_longterm,25714.0,LongTermDebtNoncurrent,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,debt_longterm,24472.0,LongTermDebtNoncurrent,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,debt_longterm,27351.0,LongTermDebtNoncurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,debt_longterm,30696.0,LongTermDebtNoncurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,finance_receivables_current,8991.0,NotesAndLoansReceivableNetCurrent,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,finance_receivables_current,8522.0,NotesAndLoansReceivableNetCurrent,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,finance_receivables_current,8757.0,NotesAndLoansReceivableNetCurrent,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,finance_receivables_current,8650.0,NotesAndLoansReceivableNetCurrent,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,finance_receivables_current,9336.0,NotesAndLoansReceivableNetCurrent,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,finance_receivables_current,9463.0,NotesAndLoansReceivableNetCurrent,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,finance_receivables_current,8898.0,NotesAndLoansReceivableNetCurrent,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,finance_receivables_current,9013.0,NotesAndLoansReceivableNetCurrent,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,finance_receivables_current,9510.0,NotesAndLoansReceivableNetCurrent,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,finance_receivables_current,9565.0,NotesAndLoansReceivableNetCurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,finance_receivables_current,10649.0,NotesAndLoansReceivableNetCurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2015-12-31,finance_receivables_noncurrent,13651.0,NotesAndLoansReceivableNetNoncurrent,10-K,2017-02-15
+CAT,CATERPILLAR INC,2016-12-31,finance_receivables_noncurrent,13556.0,NotesAndLoansReceivableNetNoncurrent,10-K,2018-02-15
+CAT,CATERPILLAR INC,2017-12-31,finance_receivables_noncurrent,13542.0,NotesAndLoansReceivableNetNoncurrent,10-K,2019-02-14
+CAT,CATERPILLAR INC,2018-12-31,finance_receivables_noncurrent,13286.0,NotesAndLoansReceivableNetNoncurrent,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,finance_receivables_noncurrent,12651.0,NotesAndLoansReceivableNetNoncurrent,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,finance_receivables_noncurrent,12222.0,NotesAndLoansReceivableNetNoncurrent,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,finance_receivables_noncurrent,12707.0,NotesAndLoansReceivableNetNoncurrent,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,finance_receivables_noncurrent,12013.0,NotesAndLoansReceivableNetNoncurrent,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,finance_receivables_noncurrent,12664.0,NotesAndLoansReceivableNetNoncurrent,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,finance_receivables_noncurrent,13242.0,NotesAndLoansReceivableNetNoncurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,finance_receivables_noncurrent,14272.0,NotesAndLoansReceivableNetNoncurrent,10-K,2026-02-13
+CAT,CATERPILLAR INC,2018-12-31,marketable_securities_current,1151.0,AvailableForSaleSecuritiesDebtSecurities,10-K,2020-02-19
+CAT,CATERPILLAR INC,2019-12-31,marketable_securities_current,1365.0,AvailableForSaleSecuritiesDebtSecurities,10-K,2021-02-17
+CAT,CATERPILLAR INC,2020-12-31,marketable_securities_current,1683.0,AvailableForSaleSecuritiesDebtSecurities,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,marketable_securities_current,1721.0,AvailableForSaleSecuritiesDebtSecurities,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,marketable_securities_current,3164.0,AvailableForSaleSecuritiesDebtSecurities,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,marketable_securities_current,3797.0,AvailableForSaleSecuritiesDebtSecurities,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,marketable_securities_current,4042.0,AvailableForSaleSecuritiesDebtSecurities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,marketable_securities_current,3549.0,AvailableForSaleSecuritiesDebtSecurities,10-K,2026-02-13
+CAT,CATERPILLAR INC,2019-12-31,operating_lease_liability,634.0,OperatingLeaseLiability,10-K,2020-02-19
+CAT,CATERPILLAR INC,2022-12-31,operating_lease_liability,579.0,OperatingLeaseLiability,10-K,2023-02-15
+CAT,CATERPILLAR INC,2023-12-31,operating_lease_liability,574.0,OperatingLeaseLiability,10-K,2024-02-16
+CAT,CATERPILLAR INC,2024-12-31,operating_lease_liability,602.0,OperatingLeaseLiability,10-K,2025-02-14
+CAT,CATERPILLAR INC,2025-12-31,operating_lease_liability,728.0,OperatingLeaseLiability,10-K,2026-02-13
+CAT,CATERPILLAR INC,2020-12-31,operating_lease_rou_asset,603.0,OperatingLeaseRightOfUseAsset,10-K,2022-02-16
+CAT,CATERPILLAR INC,2021-12-31,operating_lease_rou_asset,625.0,OperatingLeaseRightOfUseAsset,10-K,2023-02-15
+CAT,CATERPILLAR INC,2022-12-31,operating_lease_rou_asset,564.0,OperatingLeaseRightOfUseAsset,10-K,2024-02-16
+CAT,CATERPILLAR INC,2023-12-31,operating_lease_rou_asset,556.0,OperatingLeaseRightOfUseAsset,10-K,2025-02-14
+CAT,CATERPILLAR INC,2024-12-31,operating_lease_rou_asset,592.0,OperatingLeaseRightOfUseAsset,10-K,2026-02-13
+CAT,CATERPILLAR INC,2025-12-31,operating_lease_rou_asset,708.0,OperatingLeaseRightOfUseAsset,10-K,2026-02-13

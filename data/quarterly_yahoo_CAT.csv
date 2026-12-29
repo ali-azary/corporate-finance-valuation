@@ -1,0 +1,748 @@
+symbol,period_end,statement,line_item,value
+CAT,2026-09-30,balance,Ordinary Shares Number,457594174.0
+CAT,2026-09-30,balance,Share Issued,457594174.0
+CAT,2026-09-30,balance,Net Debt,37272000000.0
+CAT,2026-09-30,balance,Total Debt,45201000000.0
+CAT,2026-09-30,balance,Tangible Book Value,15169000000.0
+CAT,2026-09-30,balance,Invested Capital,66684000000.0
+CAT,2026-09-30,balance,Working Capital,17168000000.0
+CAT,2026-09-30,balance,Net Tangible Assets,15169000000.0
+CAT,2026-09-30,balance,Common Stock Equity,21483000000.0
+CAT,2026-09-30,balance,Total Capitalization,53649000000.0
+CAT,2026-09-30,balance,Total Equity Gross Minority Interest,21482000000.0
+CAT,2026-09-30,balance,Minority Interest,-1000000.0
+CAT,2026-09-30,balance,Stockholders Equity,21483000000.0
+CAT,2026-09-30,balance,Gains Losses Not Affecting Retained Earnings,-1901000000.0
+CAT,2026-09-30,balance,Other Equity Adjustments,-1901000000.0
+CAT,2026-09-30,balance,Treasury Stock,56702000000.0
+CAT,2026-09-30,balance,Retained Earnings,73428000000.0
+CAT,2026-09-30,balance,Capital Stock,6658000000.0
+CAT,2026-09-30,balance,Common Stock,6658000000.0
+CAT,2026-09-30,balance,Total Liabilities Net Minority Interest,85361000000.0
+CAT,2026-09-30,balance,Total Non Current Liabilities Net Minority Interest,44695000000.0
+CAT,2026-09-30,balance,Other Non Current Liabilities,8919000000.0
+CAT,2026-09-30,balance,Employee Benefits,3610000000.0
+CAT,2026-09-30,balance,Non Current Pension And Other Postretirement Benefit Plans,3610000000.0
+CAT,2026-09-30,balance,Long Term Debt And Capital Lease Obligation,32166000000.0
+CAT,2026-09-30,balance,Long Term Debt,32166000000.0
+CAT,2026-09-30,balance,Current Liabilities,40666000000.0
+CAT,2026-09-30,balance,Other Current Liabilities,3028000000.0
+CAT,2026-09-30,balance,Current Deferred Liabilities,5329000000.0
+CAT,2026-09-30,balance,Current Deferred Revenue,5329000000.0
+CAT,2026-09-30,balance,Current Debt And Capital Lease Obligation,13035000000.0
+CAT,2026-09-30,balance,Current Debt,13035000000.0
+CAT,2026-09-30,balance,Other Current Borrowings,13035000000.0
+CAT,2026-09-30,balance,Payables And Accrued Expenses,19274000000.0
+CAT,2026-09-30,balance,Current Accrued Expenses,8701000000.0
+CAT,2026-09-30,balance,Payables,10573000000.0
+CAT,2026-09-30,balance,Dividends Payable,0.0
+CAT,2026-09-30,balance,Accounts Payable,10573000000.0
+CAT,2026-09-30,balance,Total Assets,106843000000.0
+CAT,2026-09-30,balance,Total Non Current Assets,49009000000.0
+CAT,2026-09-30,balance,Other Non Current Assets,6699000000.0
+CAT,2026-09-30,balance,Non Current Deferred Assets,2235000000.0
+CAT,2026-09-30,balance,Non Current Deferred Taxes Assets,2235000000.0
+CAT,2026-09-30,balance,Non Current Accounts Receivable,17750000000.0
+CAT,2026-09-30,balance,Goodwill And Other Intangible Assets,6314000000.0
+CAT,2026-09-30,balance,Other Intangible Assets,409000000.0
+CAT,2026-09-30,balance,Goodwill,5905000000.0
+CAT,2026-09-30,balance,Net PPE,16011000000.0
+CAT,2026-09-30,balance,Current Assets,57834000000.0
+CAT,2026-09-30,balance,Other Current Assets,3200000000.0
+CAT,2026-09-30,balance,Inventory,22214000000.0
+CAT,2026-09-30,balance,Finished Goods,9988000000.0
+CAT,2026-09-30,balance,Work In Process,2319000000.0
+CAT,2026-09-30,balance,Raw Materials,9907000000.0
+CAT,2026-09-30,balance,Receivables,24491000000.0
+CAT,2026-09-30,balance,Accounts Receivable,24491000000.0
+CAT,2026-09-30,balance,Cash Cash Equivalents And Short Term Investments,7929000000.0
+CAT,2026-09-30,balance,Cash And Cash Equivalents,7929000000.0
+CAT,2026-06-30,balance,Ordinary Shares Number,459674889.0
+CAT,2026-06-30,balance,Share Issued,459674889.0
+CAT,2026-06-30,balance,Net Debt,38433000000.0
+CAT,2026-06-30,balance,Total Debt,45146000000.0
+CAT,2026-06-30,balance,Tangible Book Value,13116000000.0
+CAT,2026-06-30,balance,Invested Capital,64541000000.0
+CAT,2026-06-30,balance,Working Capital,14660000000.0
+CAT,2026-06-30,balance,Net Tangible Assets,13116000000.0
+CAT,2026-06-30,balance,Common Stock Equity,19395000000.0
+CAT,2026-06-30,balance,Total Capitalization,51434000000.0
+CAT,2026-06-30,balance,Total Equity Gross Minority Interest,19394000000.0
+CAT,2026-06-30,balance,Minority Interest,-1000000.0
+CAT,2026-06-30,balance,Stockholders Equity,19395000000.0
+CAT,2026-06-30,balance,Gains Losses Not Affecting Retained Earnings,-1867000000.0
+CAT,2026-06-30,balance,Other Equity Adjustments,-1867000000.0
+CAT,2026-06-30,balance,Treasury Stock,54533000000.0
+CAT,2026-06-30,balance,Retained Earnings,70141000000.0
+CAT,2026-06-30,balance,Capital Stock,5654000000.0
+CAT,2026-06-30,balance,Common Stock,5654000000.0
+CAT,2026-06-30,balance,Total Liabilities Net Minority Interest,83215000000.0
+CAT,2026-06-30,balance,Total Non Current Liabilities Net Minority Interest,43425000000.0
+CAT,2026-06-30,balance,Other Non Current Liabilities,7642000000.0
+CAT,2026-06-30,balance,Employee Benefits,3744000000.0
+CAT,2026-06-30,balance,Non Current Pension And Other Postretirement Benefit Plans,3744000000.0
+CAT,2026-06-30,balance,Long Term Debt And Capital Lease Obligation,32039000000.0
+CAT,2026-06-30,balance,Long Term Debt,32039000000.0
+CAT,2026-06-30,balance,Current Liabilities,39790000000.0
+CAT,2026-06-30,balance,Other Current Liabilities,2871000000.0
+CAT,2026-06-30,balance,Current Deferred Liabilities,4777000000.0
+CAT,2026-06-30,balance,Current Deferred Revenue,4777000000.0
+CAT,2026-06-30,balance,Current Debt And Capital Lease Obligation,13107000000.0
+CAT,2026-06-30,balance,Current Debt,13107000000.0
+CAT,2026-06-30,balance,Other Current Borrowings,13107000000.0
+CAT,2026-06-30,balance,Payables And Accrued Expenses,19035000000.0
+CAT,2026-06-30,balance,Current Accrued Expenses,7973000000.0
+CAT,2026-06-30,balance,Payables,11062000000.0
+CAT,2026-06-30,balance,Dividends Payable,749000000.0
+CAT,2026-06-30,balance,Accounts Payable,10313000000.0
+CAT,2026-06-30,balance,Total Assets,102609000000.0
+CAT,2026-06-30,balance,Total Non Current Assets,48159000000.0
+CAT,2026-06-30,balance,Other Non Current Assets,6516000000.0
+CAT,2026-06-30,balance,Non Current Deferred Assets,2286000000.0
+CAT,2026-06-30,balance,Non Current Deferred Taxes Assets,2286000000.0
+CAT,2026-06-30,balance,Non Current Accounts Receivable,17450000000.0
+CAT,2026-06-30,balance,Goodwill And Other Intangible Assets,6279000000.0
+CAT,2026-06-30,balance,Other Intangible Assets,420000000.0
+CAT,2026-06-30,balance,Goodwill,5859000000.0
+CAT,2026-06-30,balance,Net PPE,15628000000.0
+CAT,2026-06-30,balance,Current Assets,54450000000.0
+CAT,2026-06-30,balance,Other Current Assets,3078000000.0
+CAT,2026-06-30,balance,Inventory,20627000000.0
+CAT,2026-06-30,balance,Finished Goods,9298000000.0
+CAT,2026-06-30,balance,Work In Process,2087000000.0
+CAT,2026-06-30,balance,Raw Materials,9242000000.0
+CAT,2026-06-30,balance,Receivables,24032000000.0
+CAT,2026-06-30,balance,Accounts Receivable,24032000000.0
+CAT,2026-06-30,balance,Cash Cash Equivalents And Short Term Investments,6713000000.0
+CAT,2026-06-30,balance,Cash And Cash Equivalents,6713000000.0
+CAT,2026-03-31,balance,Treasury Shares Number,354257598.0
+CAT,2026-03-31,balance,Ordinary Shares Number,460637026.0
+CAT,2026-03-31,balance,Share Issued,814894624.0
+CAT,2026-03-31,balance,Net Debt,38994000000.0
+CAT,2026-03-31,balance,Total Debt,43066000000.0
+CAT,2026-03-31,balance,Tangible Book Value,12377000000.0
+CAT,2026-03-31,balance,Invested Capital,61727000000.0
+CAT,2026-03-31,balance,Working Capital,12666000000.0
+CAT,2026-03-31,balance,Net Tangible Assets,12377000000.0
+CAT,2026-03-31,balance,Common Stock Equity,18661000000.0
+CAT,2026-03-31,balance,Total Capitalization,49303000000.0
+CAT,2026-03-31,balance,Total Equity Gross Minority Interest,18660000000.0
+CAT,2026-03-31,balance,Minority Interest,-1000000.0
+CAT,2026-03-31,balance,Stockholders Equity,18661000000.0
+CAT,2026-03-31,balance,Gains Losses Not Affecting Retained Earnings,-1881000000.0
+CAT,2026-03-31,balance,Other Equity Adjustments,-1881000000.0
+CAT,2026-03-31,balance,Treasury Stock,53307000000.0
+CAT,2026-03-31,balance,Retained Earnings,67997000000.0
+CAT,2026-03-31,balance,Capital Stock,5852000000.0
+CAT,2026-03-31,balance,Common Stock,5852000000.0
+CAT,2026-03-31,balance,Total Liabilities Net Minority Interest,76890000000.0
+CAT,2026-03-31,balance,Total Non Current Liabilities Net Minority Interest,40988000000.0
+CAT,2026-03-31,balance,Other Non Current Liabilities,6687000000.0
+CAT,2026-03-31,balance,Employee Benefits,3659000000.0
+CAT,2026-03-31,balance,Non Current Pension And Other Postretirement Benefit Plans,3659000000.0
+CAT,2026-03-31,balance,Long Term Debt And Capital Lease Obligation,30642000000.0
+CAT,2026-03-31,balance,Long Term Debt,30642000000.0
+CAT,2026-03-31,balance,Current Liabilities,35902000000.0
+CAT,2026-03-31,balance,Other Current Liabilities,2567000000.0
+CAT,2026-03-31,balance,Current Deferred Liabilities,4382000000.0
+CAT,2026-03-31,balance,Current Deferred Revenue,4382000000.0
+CAT,2026-03-31,balance,Current Debt And Capital Lease Obligation,12424000000.0
+CAT,2026-03-31,balance,Current Debt,12424000000.0
+CAT,2026-03-31,balance,Other Current Borrowings,12424000000.0
+CAT,2026-03-31,balance,Payables And Accrued Expenses,16529000000.0
+CAT,2026-03-31,balance,Current Accrued Expenses,6888000000.0
+CAT,2026-03-31,balance,Payables,9641000000.0
+CAT,2026-03-31,balance,Dividends Payable,0.0
+CAT,2026-03-31,balance,Accounts Payable,9641000000.0
+CAT,2026-03-31,balance,Total Assets,95550000000.0
+CAT,2026-03-31,balance,Total Non Current Assets,46982000000.0
+CAT,2026-03-31,balance,Other Non Current Assets,6199000000.0
+CAT,2026-03-31,balance,Non Current Deferred Assets,2419000000.0
+CAT,2026-03-31,balance,Non Current Deferred Taxes Assets,2419000000.0
+CAT,2026-03-31,balance,Non Current Accounts Receivable,16831000000.0
+CAT,2026-03-31,balance,Goodwill And Other Intangible Assets,6284000000.0
+CAT,2026-03-31,balance,Other Intangible Assets,419000000.0
+CAT,2026-03-31,balance,Goodwill,5865000000.0
+CAT,2026-03-31,balance,Net PPE,15249000000.0
+CAT,2026-03-31,balance,Current Assets,48568000000.0
+CAT,2026-03-31,balance,Other Current Assets,2980000000.0
+CAT,2026-03-31,balance,Inventory,19626000000.0
+CAT,2026-03-31,balance,Finished Goods,9179000000.0
+CAT,2026-03-31,balance,Work In Process,2000000000.0
+CAT,2026-03-31,balance,Raw Materials,8447000000.0
+CAT,2026-03-31,balance,Receivables,21890000000.0
+CAT,2026-03-31,balance,Accounts Receivable,21890000000.0
+CAT,2026-03-31,balance,Cash Cash Equivalents And Short Term Investments,4072000000.0
+CAT,2026-03-31,balance,Cash And Cash Equivalents,4072000000.0
+CAT,2025-12-31,balance,Treasury Shares Number,349607292.0
+CAT,2025-12-31,balance,Ordinary Shares Number,465287332.0
+CAT,2025-12-31,balance,Share Issued,814894624.0
+CAT,2025-12-31,balance,Net Debt,33344000000.0
+CAT,2025-12-31,balance,Total Debt,43330000000.0
+CAT,2025-12-31,balance,Tangible Book Value,15756000000.0
+CAT,2025-12-31,balance,Invested Capital,64642000000.0
+CAT,2025-12-31,balance,Working Capital,15927000000.0
+CAT,2025-12-31,balance,Net Tangible Assets,15756000000.0
+CAT,2025-12-31,balance,Capital Lease Obligations,6000000.0
+CAT,2025-12-31,balance,Common Stock Equity,21318000000.0
+CAT,2025-12-31,balance,Total Capitalization,52008000000.0
+CAT,2025-12-31,balance,Total Equity Gross Minority Interest,21318000000.0
+CAT,2025-12-31,balance,Minority Interest,0.0
+CAT,2025-12-31,balance,Stockholders Equity,21318000000.0
+CAT,2025-12-31,balance,Gains Losses Not Affecting Retained Earnings,-1772000000.0
+CAT,2025-12-31,balance,Other Equity Adjustments,-1772000000.0
+CAT,2025-12-31,balance,Treasury Stock,49539000000.0
+CAT,2025-12-31,balance,Retained Earnings,65448000000.0
+CAT,2025-12-31,balance,Capital Stock,7181000000.0
+CAT,2025-12-31,balance,Common Stock,7181000000.0
+CAT,2025-12-31,balance,Total Liabilities Net Minority Interest,77267000000.0
+CAT,2025-12-31,balance,Total Non Current Liabilities Net Minority Interest,40709000000.0
+CAT,2025-12-31,balance,Other Non Current Liabilities,6175000000.0
+CAT,2025-12-31,balance,Employee Benefits,3838000000.0
+CAT,2025-12-31,balance,Non Current Pension And Other Postretirement Benefit Plans,3838000000.0
+CAT,2025-12-31,balance,Long Term Debt And Capital Lease Obligation,30696000000.0
+CAT,2025-12-31,balance,Long Term Capital Lease Obligation,6000000.0
+CAT,2025-12-31,balance,Long Term Debt,30690000000.0
+CAT,2025-12-31,balance,Current Liabilities,36558000000.0
+CAT,2025-12-31,balance,Other Current Liabilities,2798000000.0
+CAT,2025-12-31,balance,Current Deferred Liabilities,3314000000.0
+CAT,2025-12-31,balance,Current Deferred Revenue,3314000000.0
+CAT,2025-12-31,balance,Current Debt And Capital Lease Obligation,12634000000.0
+CAT,2025-12-31,balance,Current Debt,12634000000.0
+CAT,2025-12-31,balance,Other Current Borrowings,7120000000.0
+CAT,2025-12-31,balance,Commercial Paper,5408000000.0
+CAT,2025-12-31,balance,Current Notes Payable,106000000.0
+CAT,2025-12-31,balance,Payables And Accrued Expenses,17812000000.0
+CAT,2025-12-31,balance,Current Accrued Expenses,8141000000.0
+CAT,2025-12-31,balance,Payables,9671000000.0
+CAT,2025-12-31,balance,Dividends Payable,703000000.0
+CAT,2025-12-31,balance,Accounts Payable,8968000000.0
+CAT,2025-12-31,balance,Total Assets,98585000000.0
+CAT,2025-12-31,balance,Total Non Current Assets,46100000000.0
+CAT,2025-12-31,balance,Other Non Current Assets,6102000000.0
+CAT,2025-12-31,balance,Non Current Deferred Assets,2882000000.0
+CAT,2025-12-31,balance,Non Current Deferred Taxes Assets,2882000000.0
+CAT,2025-12-31,balance,Non Current Accounts Receivable,16414000000.0
+CAT,2025-12-31,balance,Goodwill And Other Intangible Assets,5562000000.0
+CAT,2025-12-31,balance,Other Intangible Assets,241000000.0
+CAT,2025-12-31,balance,Goodwill,5321000000.0
+CAT,2025-12-31,balance,Net PPE,15140000000.0
+CAT,2025-12-31,balance,Accumulated Depreciation,-16766000000.0
+CAT,2025-12-31,balance,Gross PPE,31906000000.0
+CAT,2025-12-31,balance,Construction In Progress,2092000000.0
+CAT,2025-12-31,balance,Other Properties,6004000000.0
+CAT,2025-12-31,balance,Machinery Furniture Equipment,15433000000.0
+CAT,2025-12-31,balance,Buildings And Improvements,7761000000.0
+CAT,2025-12-31,balance,Land And Improvements,616000000.0
+CAT,2025-12-31,balance,Properties,0.0
+CAT,2025-12-31,balance,Current Assets,52485000000.0
+CAT,2025-12-31,balance,Other Current Assets,2801000000.0
+CAT,2025-12-31,balance,Inventory,18135000000.0
+CAT,2025-12-31,balance,Finished Goods,8725000000.0
+CAT,2025-12-31,balance,Work In Process,1598000000.0
+CAT,2025-12-31,balance,Raw Materials,7812000000.0
+CAT,2025-12-31,balance,Receivables,21569000000.0
+CAT,2025-12-31,balance,Accounts Receivable,21569000000.0
+CAT,2025-12-31,balance,Cash Cash Equivalents And Short Term Investments,9980000000.0
+CAT,2025-12-31,balance,Cash And Cash Equivalents,9980000000.0
+CAT,2025-09-30,balance,Treasury Shares Number,346915028.0
+CAT,2025-09-30,balance,Ordinary Shares Number,467979596.0
+CAT,2025-09-30,balance,Share Issued,814894624.0
+CAT,2025-09-30,balance,Net Debt,33996000000.0
+CAT,2025-09-30,balance,Total Debt,41534000000.0
+CAT,2025-09-30,balance,Tangible Book Value,15048000000.0
+CAT,2025-09-30,balance,Invested Capital,62192000000.0
+CAT,2025-09-30,balance,Working Capital,13827000000.0
+CAT,2025-09-30,balance,Net Tangible Assets,15048000000.0
+CAT,2025-09-30,balance,Common Stock Equity,20658000000.0
+CAT,2025-09-30,balance,Total Capitalization,48394000000.0
+CAT,2025-09-30,balance,Total Equity Gross Minority Interest,20659000000.0
+CAT,2025-09-30,balance,Minority Interest,1000000.0
+CAT,2025-09-30,balance,Stockholders Equity,20658000000.0
+CAT,2025-09-30,balance,Gains Losses Not Affecting Retained Earnings,-1723000000.0
+CAT,2025-09-30,balance,Other Equity Adjustments,-1723000000.0
+CAT,2025-09-30,balance,Treasury Stock,48302000000.0
+CAT,2025-09-30,balance,Retained Earnings,64460000000.0
+CAT,2025-09-30,balance,Capital Stock,6223000000.0
+CAT,2025-09-30,balance,Common Stock,6223000000.0
+CAT,2025-09-30,balance,Total Liabilities Net Minority Interest,73063000000.0
+CAT,2025-09-30,balance,Total Non Current Liabilities Net Minority Interest,37072000000.0
+CAT,2025-09-30,balance,Other Non Current Liabilities,5672000000.0
+CAT,2025-09-30,balance,Employee Benefits,3664000000.0
+CAT,2025-09-30,balance,Non Current Pension And Other Postretirement Benefit Plans,3664000000.0
+CAT,2025-09-30,balance,Long Term Debt And Capital Lease Obligation,27736000000.0
+CAT,2025-09-30,balance,Long Term Debt,27736000000.0
+CAT,2025-09-30,balance,Current Liabilities,35991000000.0
+CAT,2025-09-30,balance,Other Current Liabilities,2760000000.0
+CAT,2025-09-30,balance,Current Deferred Liabilities,3391000000.0
+CAT,2025-09-30,balance,Current Deferred Revenue,3391000000.0
+CAT,2025-09-30,balance,Current Debt And Capital Lease Obligation,13798000000.0
+CAT,2025-09-30,balance,Current Debt,13798000000.0
+CAT,2025-09-30,balance,Other Current Borrowings,13798000000.0
+CAT,2025-09-30,balance,Payables And Accrued Expenses,16042000000.0
+CAT,2025-09-30,balance,Current Accrued Expenses,7313000000.0
+CAT,2025-09-30,balance,Payables,8729000000.0
+CAT,2025-09-30,balance,Dividends Payable,0.0
+CAT,2025-09-30,balance,Accounts Payable,8729000000.0
+CAT,2025-09-30,balance,Total Assets,93722000000.0
+CAT,2025-09-30,balance,Total Non Current Assets,43904000000.0
+CAT,2025-09-30,balance,Other Non Current Assets,5381000000.0
+CAT,2025-09-30,balance,Non Current Deferred Assets,3000000000.0
+CAT,2025-09-30,balance,Non Current Deferred Taxes Assets,3000000000.0
+CAT,2025-09-30,balance,Non Current Accounts Receivable,15603000000.0
+CAT,2025-09-30,balance,Goodwill And Other Intangible Assets,5610000000.0
+CAT,2025-09-30,balance,Other Intangible Assets,281000000.0
+CAT,2025-09-30,balance,Goodwill,5329000000.0
+CAT,2025-09-30,balance,Net PPE,14310000000.0
+CAT,2025-09-30,balance,Current Assets,49818000000.0
+CAT,2025-09-30,balance,Other Current Assets,2861000000.0
+CAT,2025-09-30,balance,Inventory,18958000000.0
+CAT,2025-09-30,balance,Finished Goods,9325000000.0
+CAT,2025-09-30,balance,Work In Process,1755000000.0
+CAT,2025-09-30,balance,Raw Materials,7878000000.0
+CAT,2025-09-30,balance,Receivables,20461000000.0
+CAT,2025-09-30,balance,Accounts Receivable,20461000000.0
+CAT,2025-09-30,balance,Cash Cash Equivalents And Short Term Investments,7538000000.0
+CAT,2025-09-30,balance,Cash And Cash Equivalents,7538000000.0
+CAT,2025-06-30,balance,Treasury Shares Number,346415701.0
+CAT,2025-03-31,balance,Treasury Shares Number,343852836.0
+CAT,2026-09-30,income,Tax Effect Of Unusual Items,18778000.0
+CAT,2026-09-30,income,Tax Rate For Calcs,0.229
+CAT,2026-09-30,income,Normalized EBITDA,4882000000.0
+CAT,2026-09-30,income,Total Unusual Items,82000000.0
+CAT,2026-09-30,income,Total Unusual Items Excluding Goodwill,82000000.0
+CAT,2026-09-30,income,Net Income From Continuing Operation Net Minority Interest,3287000000.0
+CAT,2026-09-30,income,Reconciled Depreciation,615000000.0
+CAT,2026-09-30,income,Reconciled Cost Of Revenue,13716000000.0
+CAT,2026-09-30,income,EBIT,4349000000.0
+CAT,2026-09-30,income,Net Interest Income,-129000000.0
+CAT,2026-09-30,income,Interest Expense,129000000.0
+CAT,2026-09-30,income,Normalized Income,3223778000.0
+CAT,2026-09-30,income,Net Income From Continuing And Discontinued Operation,3287000000.0
+CAT,2026-09-30,income,Total Expenses,16468000000.0
+CAT,2026-09-30,income,Total Operating Income As Reported,4214000000.0
+CAT,2026-09-30,income,Diluted NI Availto Com Stockholders,3287000000.0
+CAT,2026-09-30,income,Net Income Common Stockholders,3287000000.0
+CAT,2026-09-30,income,Net Income,3287000000.0
+CAT,2026-09-30,income,Minority Interests,1000000.0
+CAT,2026-09-30,income,Net Income Including Noncontrolling Interests,3286000000.0
+CAT,2026-09-30,income,Net Income Continuous Operations,3286000000.0
+CAT,2026-09-30,income,Earnings From Equity Interest Net Of Tax,34000000.0
+CAT,2026-09-30,income,Tax Provision,968000000.0
+CAT,2026-09-30,income,Pretax Income,4220000000.0
+CAT,2026-09-30,income,Other Income Expense,135000000.0
+CAT,2026-09-30,income,Other Non Operating Income Expenses,53000000.0
+CAT,2026-09-30,income,Gain On Sale Of Security,82000000.0
+CAT,2026-09-30,income,Net Non Operating Interest Income Expense,-129000000.0
+CAT,2026-09-30,income,Interest Expense Non Operating,129000000.0
+CAT,2026-09-30,income,Operating Income,4214000000.0
+CAT,2026-09-30,income,Operating Expense,2752000000.0
+CAT,2026-09-30,income,Other Operating Expenses,359000000.0
+CAT,2026-09-30,income,Research And Development,596000000.0
+CAT,2026-09-30,income,Selling General And Administration,1797000000.0
+CAT,2026-09-30,income,Gross Profit,6966000000.0
+CAT,2026-09-30,income,Cost Of Revenue,13716000000.0
+CAT,2026-09-30,income,Operating Revenue,20682000000.0
+CAT,2026-06-30,income,Tax Effect Of Unusual Items,48048000.0
+CAT,2026-06-30,income,Tax Rate For Calcs,0.231
+CAT,2026-06-30,income,Normalized EBITDA,5101000000.0
+CAT,2026-06-30,income,Total Unusual Items,208000000.0
+CAT,2026-06-30,income,Total Unusual Items Excluding Goodwill,208000000.0
+CAT,2026-06-30,income,Net Income From Continuing Operation Net Minority Interest,3593000000.0
+CAT,2026-06-30,income,Reconciled Depreciation,616000000.0
+CAT,2026-06-30,income,Reconciled Cost Of Revenue,13143000000.0
+CAT,2026-06-30,income,EBIT,4693000000.0
+CAT,2026-06-30,income,Net Interest Income,-135000000.0
+CAT,2026-06-30,income,Interest Expense,135000000.0
+CAT,2026-06-30,income,Normalized Income,3433048000.0
+CAT,2026-06-30,income,Net Income From Continuing And Discontinued Operation,3593000000.0
+CAT,2026-06-30,income,Total Expenses,16248000000.0
+CAT,2026-06-30,income,Total Operating Income As Reported,4295000000.0
+CAT,2026-06-30,income,Diluted NI Availto Com Stockholders,3593000000.0
+CAT,2026-06-30,income,Net Income Common Stockholders,3593000000.0
+CAT,2026-06-30,income,Net Income,3593000000.0
+CAT,2026-06-30,income,Minority Interests,0.0
+CAT,2026-06-30,income,Net Income Including Noncontrolling Interests,3593000000.0
+CAT,2026-06-30,income,Net Income Continuous Operations,3593000000.0
+CAT,2026-06-30,income,Earnings From Equity Interest Net Of Tax,90000000.0
+CAT,2026-06-30,income,Tax Provision,1055000000.0
+CAT,2026-06-30,income,Pretax Income,4558000000.0
+CAT,2026-06-30,income,Other Income Expense,398000000.0
+CAT,2026-06-30,income,Other Non Operating Income Expenses,190000000.0
+CAT,2026-06-30,income,Gain On Sale Of Security,208000000.0
+CAT,2026-06-30,income,Net Non Operating Interest Income Expense,-135000000.0
+CAT,2026-06-30,income,Interest Expense Non Operating,135000000.0
+CAT,2026-06-30,income,Operating Income,4295000000.0
+CAT,2026-06-30,income,Operating Expense,3105000000.0
+CAT,2026-06-30,income,Other Operating Expenses,471000000.0
+CAT,2026-06-30,income,Research And Development,616000000.0
+CAT,2026-06-30,income,Selling General And Administration,2018000000.0
+CAT,2026-06-30,income,Gross Profit,7400000000.0
+CAT,2026-06-30,income,Cost Of Revenue,13143000000.0
+CAT,2026-06-30,income,Operating Revenue,20543000000.0
+CAT,2026-03-31,income,Tax Effect Of Unusual Items,28586110.246029
+CAT,2026-03-31,income,Tax Rate For Calcs,0.208658
+CAT,2026-03-31,income,Normalized EBITDA,3803000000.0
+CAT,2026-03-31,income,Total Unusual Items,137000000.0
+CAT,2026-03-31,income,Total Unusual Items Excluding Goodwill,137000000.0
+CAT,2026-03-31,income,Net Income From Continuing Operation Net Minority Interest,2549000000.0
+CAT,2026-03-31,income,Reconciled Depreciation,595000000.0
+CAT,2026-03-31,income,Reconciled Cost Of Revenue,11651000000.0
+CAT,2026-03-31,income,EBIT,3345000000.0
+CAT,2026-03-31,income,Net Interest Income,-134000000.0
+CAT,2026-03-31,income,Interest Expense,134000000.0
+CAT,2026-03-31,income,Normalized Income,2440586110.246029
+CAT,2026-03-31,income,Net Income From Continuing And Discontinued Operation,2549000000.0
+CAT,2026-03-31,income,Total Expenses,14330000000.0
+CAT,2026-03-31,income,Total Operating Income As Reported,3085000000.0
+CAT,2026-03-31,income,Diluted NI Availto Com Stockholders,2549000000.0
+CAT,2026-03-31,income,Net Income Common Stockholders,2549000000.0
+CAT,2026-03-31,income,Net Income,2549000000.0
+CAT,2026-03-31,income,Minority Interests,1000000.0
+CAT,2026-03-31,income,Net Income Including Noncontrolling Interests,2548000000.0
+CAT,2026-03-31,income,Net Income Continuous Operations,2548000000.0
+CAT,2026-03-31,income,Earnings From Equity Interest Net Of Tax,7000000.0
+CAT,2026-03-31,income,Tax Provision,670000000.0
+CAT,2026-03-31,income,Pretax Income,3211000000.0
+CAT,2026-03-31,income,Other Income Expense,260000000.0
+CAT,2026-03-31,income,Other Non Operating Income Expenses,123000000.0
+CAT,2026-03-31,income,Gain On Sale Of Security,137000000.0
+CAT,2026-03-31,income,Net Non Operating Interest Income Expense,-134000000.0
+CAT,2026-03-31,income,Interest Expense Non Operating,134000000.0
+CAT,2026-03-31,income,Operating Income,3085000000.0
+CAT,2026-03-31,income,Operating Expense,2679000000.0
+CAT,2026-03-31,income,Other Operating Expenses,326000000.0
+CAT,2026-03-31,income,Research And Development,537000000.0
+CAT,2026-03-31,income,Selling General And Administration,1816000000.0
+CAT,2026-03-31,income,Gross Profit,5764000000.0
+CAT,2026-03-31,income,Cost Of Revenue,11651000000.0
+CAT,2026-03-31,income,Operating Revenue,17415000000.0
+CAT,2025-12-31,income,Tax Effect Of Unusual Items,25411764.705882
+CAT,2025-12-31,income,Tax Rate For Calcs,0.235294
+CAT,2025-12-31,income,Normalized EBITDA,3643000000.0
+CAT,2025-12-31,income,Total Unusual Items,108000000.0
+CAT,2025-12-31,income,Total Unusual Items Excluding Goodwill,108000000.0
+CAT,2025-12-31,income,Net Income From Continuing Operation Net Minority Interest,2402000000.0
+CAT,2025-12-31,income,Reconciled Depreciation,598000000.0
+CAT,2025-12-31,income,Reconciled Cost Of Revenue,13658000000.0
+CAT,2025-12-31,income,EBIT,3153000000.0
+CAT,2025-12-31,income,Net Interest Income,-127000000.0
+CAT,2025-12-31,income,Interest Expense,127000000.0
+CAT,2025-12-31,income,Normalized Income,2319411764.705882
+CAT,2025-12-31,income,Net Income From Continuing And Discontinued Operation,2402000000.0
+CAT,2025-12-31,income,Total Expenses,16473000000.0
+CAT,2025-12-31,income,Total Operating Income As Reported,2660000000.0
+CAT,2025-12-31,income,Diluted NI Availto Com Stockholders,2402000000.0
+CAT,2025-12-31,income,Net Income Common Stockholders,2402000000.0
+CAT,2025-12-31,income,Net Income,2402000000.0
+CAT,2025-12-31,income,Minority Interests,1000000.0
+CAT,2025-12-31,income,Net Income Including Noncontrolling Interests,2401000000.0
+CAT,2025-12-31,income,Net Income Continuous Operations,2401000000.0
+CAT,2025-12-31,income,Earnings From Equity Interest Net Of Tax,87000000.0
+CAT,2025-12-31,income,Tax Provision,712000000.0
+CAT,2025-12-31,income,Pretax Income,3026000000.0
+CAT,2025-12-31,income,Other Income Expense,493000000.0
+CAT,2025-12-31,income,Other Non Operating Income Expenses,385000000.0
+CAT,2025-12-31,income,Gain On Sale Of Security,108000000.0
+CAT,2025-12-31,income,Net Non Operating Interest Income Expense,-127000000.0
+CAT,2025-12-31,income,Interest Expense Non Operating,127000000.0
+CAT,2025-12-31,income,Operating Income,2660000000.0
+CAT,2025-12-31,income,Operating Expense,2815000000.0
+CAT,2025-12-31,income,Other Operating Expenses,377000000.0
+CAT,2025-12-31,income,Research And Development,562000000.0
+CAT,2025-12-31,income,Selling General And Administration,1876000000.0
+CAT,2025-12-31,income,Gross Profit,5475000000.0
+CAT,2025-12-31,income,Cost Of Revenue,13658000000.0
+CAT,2025-12-31,income,Operating Revenue,19133000000.0
+CAT,2025-09-30,income,Tax Effect Of Unusual Items,27269587.464023
+CAT,2025-09-30,income,Tax Rate For Calcs,0.267349
+CAT,2025-09-30,income,Normalized EBITDA,3728000000.0
+CAT,2025-09-30,income,Total Unusual Items,102000000.0
+CAT,2025-09-30,income,Total Unusual Items Excluding Goodwill,102000000.0
+CAT,2025-09-30,income,Net Income From Continuing Operation Net Minority Interest,2300000000.0
+CAT,2025-09-30,income,Reconciled Depreciation,570000000.0
+CAT,2025-09-30,income,Reconciled Cost Of Revenue,12019000000.0
+CAT,2025-09-30,income,EBIT,3260000000.0
+CAT,2025-09-30,income,Net Interest Income,-133000000.0
+CAT,2025-09-30,income,Interest Expense,133000000.0
+CAT,2025-09-30,income,Normalized Income,2225269587.464023
+CAT,2025-09-30,income,Net Income From Continuing And Discontinued Operation,2300000000.0
+CAT,2025-09-30,income,Total Expenses,14586000000.0
+CAT,2025-09-30,income,Total Operating Income As Reported,3052000000.0
+CAT,2025-09-30,income,Diluted NI Availto Com Stockholders,2300000000.0
+CAT,2025-09-30,income,Net Income Common Stockholders,2300000000.0
+CAT,2025-09-30,income,Net Income,2300000000.0
+CAT,2025-09-30,income,Minority Interests,1000000.0
+CAT,2025-09-30,income,Net Income Including Noncontrolling Interests,2299000000.0
+CAT,2025-09-30,income,Net Income Continuous Operations,2299000000.0
+CAT,2025-09-30,income,Earnings From Equity Interest Net Of Tax,8000000.0
+CAT,2025-09-30,income,Tax Provision,836000000.0
+CAT,2025-09-30,income,Pretax Income,3127000000.0
+CAT,2025-09-30,income,Other Income Expense,208000000.0
+CAT,2025-09-30,income,Other Non Operating Income Expenses,106000000.0
+CAT,2025-09-30,income,Gain On Sale Of Security,102000000.0
+CAT,2025-09-30,income,Net Non Operating Interest Income Expense,-133000000.0
+CAT,2025-09-30,income,Interest Expense Non Operating,133000000.0
+CAT,2025-09-30,income,Operating Income,3052000000.0
+CAT,2025-09-30,income,Operating Expense,2567000000.0
+CAT,2025-09-30,income,Other Operating Expenses,190000000.0
+CAT,2025-09-30,income,Research And Development,555000000.0
+CAT,2025-09-30,income,Selling General And Administration,1822000000.0
+CAT,2025-09-30,income,Gross Profit,5619000000.0
+CAT,2025-09-30,income,Cost Of Revenue,12019000000.0
+CAT,2025-09-30,income,Operating Revenue,17638000000.0
+CAT,2026-09-30,cashflow,Free Cash Flow,3288000000.0
+CAT,2026-09-30,cashflow,Repurchase Of Capital Stock,-1233000000.0
+CAT,2026-09-30,cashflow,Repayment Of Debt,-2732000000.0
+CAT,2026-09-30,cashflow,Issuance Of Debt,3127000000.0
+CAT,2026-09-30,cashflow,Capital Expenditure,-1064000000.0
+CAT,2026-09-30,cashflow,End Cash Position,7935000000.0
+CAT,2026-09-30,cashflow,Beginning Cash Position,6720000000.0
+CAT,2026-09-30,cashflow,Effect Of Exchange Rate Changes,-28000000.0
+CAT,2026-09-30,cashflow,Changes In Cash,1243000000.0
+CAT,2026-09-30,cashflow,Financing Cash Flow,-1793000000.0
+CAT,2026-09-30,cashflow,Cash Flow From Continuing Financing Activities,-1793000000.0
+CAT,2026-09-30,cashflow,Net Other Financing Charges,0.0
+CAT,2026-09-30,cashflow,Cash Dividends Paid,-749000000.0
+CAT,2026-09-30,cashflow,Common Stock Dividend Paid,-749000000.0
+CAT,2026-09-30,cashflow,Net Common Stock Issuance,-1233000000.0
+CAT,2026-09-30,cashflow,Common Stock Payments,-1233000000.0
+CAT,2026-09-30,cashflow,Net Issuance Payments Of Debt,189000000.0
+CAT,2026-09-30,cashflow,Net Short Term Debt Issuance,-206000000.0
+CAT,2026-09-30,cashflow,Net Long Term Debt Issuance,395000000.0
+CAT,2026-09-30,cashflow,Long Term Debt Payments,-2732000000.0
+CAT,2026-09-30,cashflow,Long Term Debt Issuance,3127000000.0
+CAT,2026-09-30,cashflow,Investing Cash Flow,-1316000000.0
+CAT,2026-09-30,cashflow,Cash Flow From Continuing Investing Activities,-1316000000.0
+CAT,2026-09-30,cashflow,Net Other Investing Changes,-350000000.0
+CAT,2026-09-30,cashflow,Net Investment Purchase And Sale,-239000000.0
+CAT,2026-09-30,cashflow,Sale Of Investment,569000000.0
+CAT,2026-09-30,cashflow,Purchase Of Investment,-808000000.0
+CAT,2026-09-30,cashflow,Net Business Purchase And Sale,0.0
+CAT,2026-09-30,cashflow,Purchase Of Business,0.0
+CAT,2026-09-30,cashflow,Net PPE Purchase And Sale,337000000.0
+CAT,2026-09-30,cashflow,Sale Of PPE,337000000.0
+CAT,2026-09-30,cashflow,Capital Expenditure Reported,-1064000000.0
+CAT,2026-09-30,cashflow,Operating Cash Flow,4352000000.0
+CAT,2026-09-30,cashflow,Cash Flow From Continuing Operating Activities,4352000000.0
+CAT,2026-09-30,cashflow,Change In Working Capital,194000000.0
+CAT,2026-09-30,cashflow,Change In Other Working Capital,1426000000.0
+CAT,2026-09-30,cashflow,Change In Other Current Liabilities,166000000.0
+CAT,2026-09-30,cashflow,Change In Other Current Assets,-158000000.0
+CAT,2026-09-30,cashflow,Change In Payables And Accrued Expense,904000000.0
+CAT,2026-09-30,cashflow,Change In Accrued Expense,680000000.0
+CAT,2026-09-30,cashflow,Change In Payable,224000000.0
+CAT,2026-09-30,cashflow,Change In Account Payable,224000000.0
+CAT,2026-09-30,cashflow,Change In Inventory,-1565000000.0
+CAT,2026-09-30,cashflow,Change In Receivables,-579000000.0
+CAT,2026-09-30,cashflow,Other Non Cash Items,271000000.0
+CAT,2026-09-30,cashflow,Deferred Tax,-14000000.0
+CAT,2026-09-30,cashflow,Deferred Income Tax,-14000000.0
+CAT,2026-09-30,cashflow,Depreciation Amortization Depletion,615000000.0
+CAT,2026-09-30,cashflow,Depreciation And Amortization,615000000.0
+CAT,2026-09-30,cashflow,Operating Gains Losses,0.0
+CAT,2026-09-30,cashflow,Gain Loss On Sale Of Business,0.0
+CAT,2026-09-30,cashflow,Net Income From Continuing Operations,3286000000.0
+CAT,2026-06-30,cashflow,Free Cash Flow,3260000000.0
+CAT,2026-06-30,cashflow,Repurchase Of Capital Stock,-1518000000.0
+CAT,2026-06-30,cashflow,Repayment Of Debt,-1541000000.0
+CAT,2026-06-30,cashflow,Issuance Of Debt,3455000000.0
+CAT,2026-06-30,cashflow,Capital Expenditure,-1111000000.0
+CAT,2026-06-30,cashflow,End Cash Position,6720000000.0
+CAT,2026-06-30,cashflow,Beginning Cash Position,4076000000.0
+CAT,2026-06-30,cashflow,Effect Of Exchange Rate Changes,20000000.0
+CAT,2026-06-30,cashflow,Changes In Cash,2624000000.0
+CAT,2026-06-30,cashflow,Financing Cash Flow,-83000000.0
+CAT,2026-06-30,cashflow,Cash Flow From Continuing Financing Activities,-83000000.0
+CAT,2026-06-30,cashflow,Cash Dividends Paid,-696000000.0
+CAT,2026-06-30,cashflow,Common Stock Dividend Paid,-696000000.0
+CAT,2026-06-30,cashflow,Net Common Stock Issuance,-1518000000.0
+CAT,2026-06-30,cashflow,Common Stock Payments,-1518000000.0
+CAT,2026-06-30,cashflow,Net Issuance Payments Of Debt,2180000000.0
+CAT,2026-06-30,cashflow,Net Short Term Debt Issuance,266000000.0
+CAT,2026-06-30,cashflow,Net Long Term Debt Issuance,1914000000.0
+CAT,2026-06-30,cashflow,Long Term Debt Payments,-1541000000.0
+CAT,2026-06-30,cashflow,Long Term Debt Issuance,3455000000.0
+CAT,2026-06-30,cashflow,Investing Cash Flow,-1664000000.0
+CAT,2026-06-30,cashflow,Cash Flow From Continuing Investing Activities,-1664000000.0
+CAT,2026-06-30,cashflow,Net Other Investing Changes,-377000000.0
+CAT,2026-06-30,cashflow,Net Investment Purchase And Sale,-329000000.0
+CAT,2026-06-30,cashflow,Sale Of Investment,373000000.0
+CAT,2026-06-30,cashflow,Purchase Of Investment,-702000000.0
+CAT,2026-06-30,cashflow,Net Business Purchase And Sale,-92000000.0
+CAT,2026-06-30,cashflow,Net PPE Purchase And Sale,245000000.0
+CAT,2026-06-30,cashflow,Sale Of PPE,245000000.0
+CAT,2026-06-30,cashflow,Capital Expenditure Reported,-1111000000.0
+CAT,2026-06-30,cashflow,Operating Cash Flow,4371000000.0
+CAT,2026-06-30,cashflow,Cash Flow From Continuing Operating Activities,4371000000.0
+CAT,2026-06-30,cashflow,Change In Working Capital,3000000.0
+CAT,2026-06-30,cashflow,Change In Other Working Capital,1248000000.0
+CAT,2026-06-30,cashflow,Change In Other Current Liabilities,401000000.0
+CAT,2026-06-30,cashflow,Change In Other Current Assets,91000000.0
+CAT,2026-06-30,cashflow,Change In Payables And Accrued Expense,1696000000.0
+CAT,2026-06-30,cashflow,Change In Accrued Expense,1106000000.0
+CAT,2026-06-30,cashflow,Change In Payable,590000000.0
+CAT,2026-06-30,cashflow,Change In Account Payable,590000000.0
+CAT,2026-06-30,cashflow,Change In Inventory,-1052000000.0
+CAT,2026-06-30,cashflow,Change In Receivables,-2381000000.0
+CAT,2026-06-30,cashflow,Other Non Cash Items,-90000000.0
+CAT,2026-06-30,cashflow,Deferred Tax,110000000.0
+CAT,2026-06-30,cashflow,Deferred Income Tax,110000000.0
+CAT,2026-06-30,cashflow,Depreciation Amortization Depletion,616000000.0
+CAT,2026-06-30,cashflow,Depreciation And Amortization,616000000.0
+CAT,2026-06-30,cashflow,Net Income From Continuing Operations,3593000000.0
+CAT,2026-03-31,cashflow,Free Cash Flow,819000000.0
+CAT,2026-03-31,cashflow,Repurchase Of Capital Stock,-5125000000.0
+CAT,2026-03-31,cashflow,Repayment Of Debt,-3222000000.0
+CAT,2026-03-31,cashflow,Issuance Of Debt,3908000000.0
+CAT,2026-03-31,cashflow,Capital Expenditure,-1051000000.0
+CAT,2026-03-31,cashflow,End Cash Position,4076000000.0
+CAT,2026-03-31,cashflow,Beginning Cash Position,9986000000.0
+CAT,2026-03-31,cashflow,Effect Of Exchange Rate Changes,-55000000.0
+CAT,2026-03-31,cashflow,Changes In Cash,-5855000000.0
+CAT,2026-03-31,cashflow,Financing Cash Flow,-5950000000.0
+CAT,2026-03-31,cashflow,Cash Flow From Continuing Financing Activities,-5950000000.0
+CAT,2026-03-31,cashflow,Cash Dividends Paid,-703000000.0
+CAT,2026-03-31,cashflow,Common Stock Dividend Paid,-703000000.0
+CAT,2026-03-31,cashflow,Net Common Stock Issuance,-5125000000.0
+CAT,2026-03-31,cashflow,Common Stock Payments,-5125000000.0
+CAT,2026-03-31,cashflow,Net Issuance Payments Of Debt,-122000000.0
+CAT,2026-03-31,cashflow,Net Short Term Debt Issuance,-808000000.0
+CAT,2026-03-31,cashflow,Net Long Term Debt Issuance,686000000.0
+CAT,2026-03-31,cashflow,Long Term Debt Payments,-3222000000.0
+CAT,2026-03-31,cashflow,Long Term Debt Issuance,3908000000.0
+CAT,2026-03-31,cashflow,Investing Cash Flow,-1775000000.0
+CAT,2026-03-31,cashflow,Cash Flow From Continuing Investing Activities,-1775000000.0
+CAT,2026-03-31,cashflow,Net Other Investing Changes,-21000000.0
+CAT,2026-03-31,cashflow,Net Investment Purchase And Sale,-894000000.0
+CAT,2026-03-31,cashflow,Sale Of Investment,361000000.0
+CAT,2026-03-31,cashflow,Purchase Of Investment,-1255000000.0
+CAT,2026-03-31,cashflow,Net Business Purchase And Sale,0.0
+CAT,2026-03-31,cashflow,Sale Of Business,0.0
+CAT,2026-03-31,cashflow,Net PPE Purchase And Sale,191000000.0
+CAT,2026-03-31,cashflow,Sale Of PPE,191000000.0
+CAT,2026-03-31,cashflow,Capital Expenditure Reported,-1051000000.0
+CAT,2026-03-31,cashflow,Operating Cash Flow,1870000000.0
+CAT,2026-03-31,cashflow,Cash Flow From Continuing Operating Activities,1870000000.0
+CAT,2026-03-31,cashflow,Change In Working Capital,-1875000000.0
+CAT,2026-03-31,cashflow,Change In Other Working Capital,1328000000.0
+CAT,2026-03-31,cashflow,Change In Other Current Liabilities,-330000000.0
+CAT,2026-03-31,cashflow,Change In Other Current Assets,-184000000.0
+CAT,2026-03-31,cashflow,Change In Payables And Accrued Expense,-387000000.0
+CAT,2026-03-31,cashflow,Change In Accrued Expense,-1325000000.0
+CAT,2026-03-31,cashflow,Change In Payable,938000000.0
+CAT,2026-03-31,cashflow,Change In Account Payable,938000000.0
+CAT,2026-03-31,cashflow,Change In Inventory,-1501000000.0
+CAT,2026-03-31,cashflow,Change In Receivables,-801000000.0
+CAT,2026-03-31,cashflow,Other Non Cash Items,68000000.0
+CAT,2026-03-31,cashflow,Deferred Tax,534000000.0
+CAT,2026-03-31,cashflow,Deferred Income Tax,534000000.0
+CAT,2026-03-31,cashflow,Depreciation Amortization Depletion,595000000.0
+CAT,2026-03-31,cashflow,Depreciation And Amortization,595000000.0
+CAT,2026-03-31,cashflow,Net Income From Continuing Operations,2548000000.0
+CAT,2025-12-31,cashflow,Free Cash Flow,2249000000.0
+CAT,2025-12-31,cashflow,Repurchase Of Capital Stock,-317000000.0
+CAT,2025-12-31,cashflow,Repayment Of Debt,-1876000000.0
+CAT,2025-12-31,cashflow,Issuance Of Debt,2651000000.0
+CAT,2025-12-31,cashflow,Capital Expenditure,-1342000000.0
+CAT,2025-12-31,cashflow,End Cash Position,9986000000.0
+CAT,2025-12-31,cashflow,Beginning Cash Position,7544000000.0
+CAT,2025-12-31,cashflow,Effect Of Exchange Rate Changes,-20000000.0
+CAT,2025-12-31,cashflow,Changes In Cash,2462000000.0
+CAT,2025-12-31,cashflow,Financing Cash Flow,751000000.0
+CAT,2025-12-31,cashflow,Cash Flow From Continuing Financing Activities,751000000.0
+CAT,2025-12-31,cashflow,Net Other Financing Charges,-1000000.0
+CAT,2025-12-31,cashflow,Cash Dividends Paid,-706000000.0
+CAT,2025-12-31,cashflow,Common Stock Dividend Paid,-706000000.0
+CAT,2025-12-31,cashflow,Net Common Stock Issuance,-317000000.0
+CAT,2025-12-31,cashflow,Common Stock Payments,-317000000.0
+CAT,2025-12-31,cashflow,Net Issuance Payments Of Debt,1775000000.0
+CAT,2025-12-31,cashflow,Net Short Term Debt Issuance,1000000000.0
+CAT,2025-12-31,cashflow,Net Long Term Debt Issuance,775000000.0
+CAT,2025-12-31,cashflow,Long Term Debt Payments,-1876000000.0
+CAT,2025-12-31,cashflow,Long Term Debt Issuance,2651000000.0
+CAT,2025-12-31,cashflow,Investing Cash Flow,-1880000000.0
+CAT,2025-12-31,cashflow,Cash Flow From Continuing Investing Activities,-1880000000.0
+CAT,2025-12-31,cashflow,Net Other Investing Changes,-601000000.0
+CAT,2025-12-31,cashflow,Net Investment Purchase And Sale,-111000000.0
+CAT,2025-12-31,cashflow,Sale Of Investment,549000000.0
+CAT,2025-12-31,cashflow,Purchase Of Investment,-660000000.0
+CAT,2025-12-31,cashflow,Net Business Purchase And Sale,10000000.0
+CAT,2025-12-31,cashflow,Sale Of Business,10000000.0
+CAT,2025-12-31,cashflow,Net PPE Purchase And Sale,164000000.0
+CAT,2025-12-31,cashflow,Sale Of PPE,164000000.0
+CAT,2025-12-31,cashflow,Capital Expenditure Reported,-1342000000.0
+CAT,2025-12-31,cashflow,Operating Cash Flow,3591000000.0
+CAT,2025-12-31,cashflow,Cash Flow From Continuing Operating Activities,3591000000.0
+CAT,2025-12-31,cashflow,Change In Working Capital,458000000.0
+CAT,2025-12-31,cashflow,Change In Other Working Capital,284000000.0
+CAT,2025-12-31,cashflow,Change In Other Current Liabilities,61000000.0
+CAT,2025-12-31,cashflow,Change In Other Current Assets,-38000000.0
+CAT,2025-12-31,cashflow,Change In Payables And Accrued Expense,963000000.0
+CAT,2025-12-31,cashflow,Change In Accrued Expense,870000000.0
+CAT,2025-12-31,cashflow,Change In Payable,93000000.0
+CAT,2025-12-31,cashflow,Change In Account Payable,93000000.0
+CAT,2025-12-31,cashflow,Change In Inventory,538000000.0
+CAT,2025-12-31,cashflow,Change In Receivables,-1350000000.0
+CAT,2025-12-31,cashflow,Other Non Cash Items,233000000.0
+CAT,2025-12-31,cashflow,Deferred Tax,165000000.0
+CAT,2025-12-31,cashflow,Deferred Income Tax,165000000.0
+CAT,2025-12-31,cashflow,Depreciation Amortization Depletion,598000000.0
+CAT,2025-12-31,cashflow,Depreciation And Amortization,598000000.0
+CAT,2025-12-31,cashflow,Gain Loss On Sale Of Business,30000000.0
+CAT,2025-12-31,cashflow,Net Income From Continuing Operations,2401000000.0
+CAT,2025-09-30,cashflow,Free Cash Flow,2666000000.0
+CAT,2025-09-30,cashflow,Repurchase Of Capital Stock,-342000000.0
+CAT,2025-09-30,cashflow,Repayment Of Debt,-2037000000.0
+CAT,2025-09-30,cashflow,Issuance Of Debt,2747000000.0
+CAT,2025-09-30,cashflow,Capital Expenditure,-1071000000.0
+CAT,2025-09-30,cashflow,End Cash Position,7544000000.0
+CAT,2025-09-30,cashflow,Beginning Cash Position,5448000000.0
+CAT,2025-09-30,cashflow,Effect Of Exchange Rate Changes,-16000000.0
+CAT,2025-09-30,cashflow,Changes In Cash,2112000000.0
+CAT,2025-09-30,cashflow,Financing Cash Flow,-305000000.0
+CAT,2025-09-30,cashflow,Cash Flow From Continuing Financing Activities,-305000000.0
+CAT,2025-09-30,cashflow,Net Other Financing Charges,0.0
+CAT,2025-09-30,cashflow,Cash Dividends Paid,-707000000.0
+CAT,2025-09-30,cashflow,Common Stock Dividend Paid,-707000000.0
+CAT,2025-09-30,cashflow,Net Common Stock Issuance,-342000000.0
+CAT,2025-09-30,cashflow,Common Stock Payments,-342000000.0
+CAT,2025-09-30,cashflow,Net Issuance Payments Of Debt,744000000.0
+CAT,2025-09-30,cashflow,Net Short Term Debt Issuance,34000000.0
+CAT,2025-09-30,cashflow,Net Long Term Debt Issuance,710000000.0
+CAT,2025-09-30,cashflow,Long Term Debt Payments,-2037000000.0
+CAT,2025-09-30,cashflow,Long Term Debt Issuance,2747000000.0
+CAT,2025-09-30,cashflow,Investing Cash Flow,-1320000000.0
+CAT,2025-09-30,cashflow,Cash Flow From Continuing Investing Activities,-1320000000.0
+CAT,2025-09-30,cashflow,Net Other Investing Changes,-367000000.0
+CAT,2025-09-30,cashflow,Net Investment Purchase And Sale,-61000000.0
+CAT,2025-09-30,cashflow,Sale Of Investment,617000000.0
+CAT,2025-09-30,cashflow,Purchase Of Investment,-678000000.0
+CAT,2025-09-30,cashflow,Net Business Purchase And Sale,0.0
+CAT,2025-09-30,cashflow,Sale Of Business,0.0
+CAT,2025-09-30,cashflow,Net PPE Purchase And Sale,179000000.0
+CAT,2025-09-30,cashflow,Sale Of PPE,179000000.0
+CAT,2025-09-30,cashflow,Capital Expenditure Reported,-1071000000.0
+CAT,2025-09-30,cashflow,Operating Cash Flow,3737000000.0
+CAT,2025-09-30,cashflow,Cash Flow From Continuing Operating Activities,3737000000.0
+CAT,2025-09-30,cashflow,Change In Working Capital,347000000.0
+CAT,2025-09-30,cashflow,Change In Other Working Capital,373000000.0
+CAT,2025-09-30,cashflow,Change In Other Current Liabilities,182000000.0
+CAT,2025-09-30,cashflow,Change In Other Current Assets,-48000000.0
+CAT,2025-09-30,cashflow,Change In Payables And Accrued Expense,685000000.0
+CAT,2025-09-30,cashflow,Change In Accrued Expense,572000000.0
+CAT,2025-09-30,cashflow,Change In Payable,113000000.0
+CAT,2025-09-30,cashflow,Change In Account Payable,113000000.0
+CAT,2025-09-30,cashflow,Change In Inventory,-376000000.0
+CAT,2025-09-30,cashflow,Change In Receivables,-469000000.0
+CAT,2025-09-30,cashflow,Other Non Cash Items,111000000.0
+CAT,2025-09-30,cashflow,Deferred Tax,410000000.0
+CAT,2025-09-30,cashflow,Deferred Income Tax,410000000.0
+CAT,2025-09-30,cashflow,Depreciation Amortization Depletion,570000000.0
+CAT,2025-09-30,cashflow,Depreciation And Amortization,570000000.0
+CAT,2025-09-30,cashflow,Gain Loss On Sale Of Business,0.0
+CAT,2025-09-30,cashflow,Net Income From Continuing Operations,2299000000.0
+CAT,2025-06-30,cashflow,Sale Of Business,0.0
+CAT,2025-06-30,cashflow,Gain Loss On Sale Of Business,0.0
+CAT,2025-03-31,cashflow,Sale Of Business,12000000.0
+CAT,2025-03-31,cashflow,Gain Loss On Sale Of Business,0.0
